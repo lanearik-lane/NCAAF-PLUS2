@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-06T03:02:27+00:00",
+  "imported_at": "2026-12-06T21:12:59+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -51282,6 +51282,12 @@
         },
         {
           "team": "North Texas",
+          "player": "Roberto Rodriguez",
+          "position": "OL",
+          "status": "Available"
+        },
+        {
+          "team": "North Texas",
           "player": "Chaston Ditta",
           "position": "QB",
           "status": "Out"
@@ -51300,9 +51306,21 @@
         },
         {
           "team": "North Texas",
+          "player": "Colin Page",
+          "position": "RB",
+          "status": "Available"
+        },
+        {
+          "team": "North Texas",
           "player": "Aaden Little",
           "position": "S",
           "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Julian Knox Sr.",
+          "position": "S",
+          "status": "Available"
         },
         {
           "team": "North Texas",
@@ -51324,6 +51342,18 @@
         },
         {
           "team": "North Texas",
+          "player": "Josiah Martin",
+          "position": "WR",
+          "status": "Available"
+        },
+        {
+          "team": "North Texas",
+          "player": "Kyle Koch",
+          "position": "WR",
+          "status": "Available"
+        },
+        {
+          "team": "North Texas",
           "player": "Shandon King",
           "position": "WR",
           "status": "Out"
@@ -51336,9 +51366,27 @@
         },
         {
           "team": "UTSA",
+          "player": "Brandon Tucker",
+          "position": "LB",
+          "status": "Available"
+        },
+        {
+          "team": "UTSA",
+          "player": "James Walley Jr.",
+          "position": "LB",
+          "status": "Available"
+        },
+        {
+          "team": "UTSA",
           "player": "Chris Bryson II",
           "position": "MB",
           "status": "Out"
+        },
+        {
+          "team": "UTSA",
+          "player": "Darrell Jones",
+          "position": "OL",
+          "status": "Available"
         },
         {
           "team": "UTSA",
@@ -51764,6 +51812,14 @@
           "status": "Out"
         }
       ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-12-navy-at-army/",
+      "game_date": "2026-12-12",
+      "title": "Navy vs Army Injury Report — Week 15",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
     }
   ]
 }
