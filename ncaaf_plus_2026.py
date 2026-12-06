@@ -396,23 +396,20 @@ AP_RANKS = {
     "Oregon":21,"Liberty":22,"Boise State":23,"Ole Miss":24,"Auburn":25,
 }
 
-# ── TEAM RECORDS (updated weekly — going into Week 14 (Conference Championship), Dec 5) ──
+# ── TEAM RECORDS (updated weekly — going into Week 14 (Conference Championship), Dec 6) ──
 TEAM_RECORDS = {
-    # Ranked teams — final regular-season records after Rivalry/Thanksgiving week (Nov 24-28)
-    # Saturday rivalry results: Georgia 11-1 (beat GT); ND 11-1 (beat Syr 52-17); Miami 11-1 (beat BC 45-11)
-    # Tennessee 10-2 (beat Vandy 26-12); Wake Forest 11-1 (beat Duke 31-7); BYU 10-2 (beat Cincy 42-10)
-    # Indiana 10-2 (beat Purdue 41-14); Alabama 9-3 (lost Iron Bowl 23-30); Auburn 8-4 (beat Bama)
-    # USC 9-3 (beat UCLA 45-10); UCLA 10-2 (lost to USC); Oklahoma 8-4 (beat Missouri 34-31)
-    # Ohio State 8-4 (beat Michigan 45-0); Florida 8-4 (beat FSU); Liberty 11-2 (beat Mo St 52-29; lost late)
-    # Washington 8-4 (beat Oregon 2OT); Oregon 8-4 (lost to Wash 2OT); Boise St 10-2 (beat CSU 49-28)
-    # Ole Miss 8-4 (beat Miss St Egg Bowl); Texas Tech 11-1; Iowa 10-2
-    "Georgia":"11-1","Utah":"12-0","Notre Dame":"11-1","Miami":"11-1","Texas":"10-2",
-    "Tennessee":"10-2","Wake Forest":"11-1","Texas Tech":"11-1","BYU":"10-2","Indiana":"10-2",
-    "Iowa":"10-2","Alabama":"9-3","USC":"9-3","UCLA":"10-2","Arizona":"9-3",
-    "Houston":"9-3","Oklahoma":"8-4","Ohio State":"8-4","Florida":"8-4","Liberty":"11-2",
-    "Washington":"8-4","Oregon":"8-4","Boise State":"10-2","Ole Miss":"8-4","Auburn":"8-4",
+    # Championship Week final results (Dec 4-5, 2026):
+    # Fri: Utah 34-33 Texas Tech (Big 12); Boise St 28-17 SDSU (MWC); Jacksonville St 20-17 Liberty (C-USA)
+    # Fri: Georgia Southern 41-17 Louisiana Tech (Sun Belt); New Mexico 30-27 NDSU (MWC)
+    # Sat: Wake Forest 34-31 Miami (ACC); Toledo 17-16 Buffalo (MAC); Georgia 34-17 Texas (SEC)
+    # Sat: Indiana 31-21 UCLA (Big Ten); UTSA OT North Texas (American)
+    "Georgia":"12-1","Utah":"14-0","Notre Dame":"11-1","Miami":"11-2","Texas":"10-3",
+    "Tennessee":"10-2","Wake Forest":"12-1","Texas Tech":"11-3","BYU":"10-2","Indiana":"11-2",
+    "Iowa":"10-2","Alabama":"9-3","USC":"9-3","UCLA":"10-3","Arizona":"9-3",
+    "Houston":"9-3","Oklahoma":"8-4","Ohio State":"8-4","Florida":"8-4","Liberty":"11-3",
+    "Washington":"8-4","Oregon":"8-4","Boise State":"12-2","Ole Miss":"8-4","Auburn":"8-4",
     "Missouri":"7-5","Kentucky":"7-4","Memphis":"8-4","South Carolina":"7-4",
-    "New Mexico":"10-2","LSU":"6-5","SMU":"7-4",
+    "New Mexico":"11-2","LSU":"6-5","SMU":"7-4",
     # SEC
     "Mississippi State":"5-8","Arkansas":"4-7","Vanderbilt":"4-8",
     "Texas A&M":"4-8",
@@ -431,28 +428,28 @@ TEAM_RECORDS = {
     "Pittsburgh":"6-5","Syracuse":"5-7","North Carolina":"5-6","Georgia Tech":"3-9",
     # AAC
     "Tulane":"6-5","Navy":"4-6","Army":"5-5","UAB":"6-5",
-    "ECU":"7-4","USF":"6-5","UTSA":"10-2","Florida Atlantic":"7-4","Tulsa":"7-5",
-    "Rice":"2-9","North Texas":"8-4","Charlotte":"1-10","Temple":"3-9",
+    "ECU":"7-4","USF":"6-5","UTSA":"11-2","Florida Atlantic":"7-4","Tulsa":"7-5",
+    "Rice":"2-9","North Texas":"8-5","Charlotte":"1-10","Temple":"3-9",
     "South Florida":"6-5","East Carolina":"7-4",
     # Sun Belt
     "Coastal Carolina":"4-7","Appalachian State":"7-5","Louisiana":"8-3","Troy":"4-7",
-    "Georgia Southern":"8-4","Old Dominion":"3-8","Arkansas State":"4-7",
+    "Georgia Southern":"9-4","Old Dominion":"3-8","Arkansas State":"4-7",
     "Georgia State":"5-6","South Alabama":"7-5","Louisiana Monroe":"2-9",
     "Marshall":"6-5","Southern Miss":"3-8","Texas State":"7-4",
     # MWC / Pac-12
     "UNLV":"8-4","Colorado State":"3-10","Air Force":"9-3","Wyoming":"7-5",
-    "Fresno State":"6-5","Nevada":"5-6","San Diego State":"6-6",
+    "Fresno State":"6-5","Nevada":"5-6","San Diego State":"6-7",
     "Washington State":"2-9","Oregon State":"6-5","San Jose State":"5-8",
     "Utah State":"4-7","Hawaii":"3-8","New Mexico State":"3-8",
     "Northern Illinois":"0-11",
-    "North Dakota St":"10-2",  # joined Mountain West 2026; in conf. championship vs New Mexico
+    "North Dakota St":"10-3",  # joined Mountain West 2026; lost conf. championship vs New Mexico
     # MAC (Tue Nov 24: Miami OH 28-24 WMich; EMich 17-12 Kent St; Nov 27: Toledo 34-31 Ohio; Buffalo 17-9 Akron)
-    "Toledo":"10-2","Miami (OH)":"8-4","Bowling Green":"3-8","Ohio":"8-4",
-    "Ball State":"3-8","Buffalo":"9-3","Central Michigan":"5-6","Akron":"2-10",
+    "Toledo":"11-2","Miami (OH)":"8-4","Bowling Green":"3-8","Ohio":"8-4",
+    "Ball State":"3-8","Buffalo":"9-4","Central Michigan":"5-6","Akron":"2-10",
     "Eastern Michigan":"5-7","Western Michigan":"8-4","UMass":"5-6","Kent State":"3-9",
     # C-USA / Indep
-    "UTEP":"1-10","FIU":"4-7","JMU":"8-3","Louisiana Tech":"9-3",
-    "Kennesaw State":"5-6","Jacksonville State":"10-3","Sam Houston":"1-10",
+    "UTEP":"1-10","FIU":"4-7","JMU":"8-3","Louisiana Tech":"9-4",
+    "Kennesaw State":"5-6","Jacksonville State":"11-3","Sam Houston":"1-10",
     "Missouri State":"4-8","Western Kentucky":"4-7","Middle Tennessee":"6-5",
     # FCS
     "South Dakota St":"6-2","Montana State":"6-2",
