@@ -384,30 +384,32 @@ def get_db(team):
     return TEAM_DB.get(name) if name else None
 
 AP_RANKS = {
-    # AP Top 25 Poll — Week 14 official (Dec 2, 2026; conference championship week)
-    # Source: Associated Press via cbssports.com (updated Nov 29, 2026)
-    # Key movers: Alabama falls to #13 (lost Iron Bowl 23-30); Tennessee +1 to #6; Washington re-enters #19
-    # Auburn re-enters at #25; Louisville OUT; Missouri OUT
-    # Dropped: Louisville, Missouri  |  New entries: Washington (#19), Auburn (#25)
-    "Georgia":1,"Utah":2,"Notre Dame":3,"Miami":4,"Texas":5,
-    "Tennessee":6,"Wake Forest":7,"Texas Tech":8,"BYU":9,"Indiana":10,
+    # AP Top 25 Poll — Week 15 official (Dec 7, 2026; post-conference championships)
+    # Source: Associated Press via sportsbrackets.net/apoll (updated Dec 7, 2026)
+    # Key movers: Wake Forest +3 to #4 (ACC champs); Indiana +2 to #8 (Big Ten champs)
+    # Miami drops to #6 (lost ACC title); Texas Tech falls to #9 (lost Big 12 title)
+    # Boise State +2 to #21 (Pac-12 champs); Oregon up to #20; New Mexico enters at #25
+    # Dropped: Liberty (lost CUSA title)  |  New entry: New Mexico (#25)
+    "Georgia":1,"Utah":2,"Notre Dame":3,"Wake Forest":4,"Texas":5,
+    "Miami":6,"Tennessee":7,"Indiana":8,"Texas Tech":9,"BYU":10,
     "Iowa":11,"USC":12,"Alabama":13,"Arizona":14,"UCLA":15,
-    "Houston":16,"Oklahoma":17,"Florida":18,"Washington":19,"Ohio State":20,
-    "Oregon":21,"Liberty":22,"Boise State":23,"Ole Miss":24,"Auburn":25,
+    "Houston":16,"Oklahoma":17,"Florida":18,"Washington":19,"Oregon":20,
+    "Boise State":21,"Ohio State":22,"Auburn":23,"Ole Miss":24,"New Mexico":25,
 }
 
-# ── TEAM RECORDS (updated weekly — going into Week 14 (Conference Championship), Dec 6) ──
+# ── TEAM RECORDS (updated weekly — going into Week 15, Dec 7) ──
 TEAM_RECORDS = {
-    # Championship Week final results (Dec 4-5, 2026):
+    # All conference championship results final (Dec 4-5, 2026):
     # Fri: Utah 34-33 Texas Tech (Big 12); Boise St 28-17 SDSU (MWC); Jacksonville St 20-17 Liberty (C-USA)
     # Fri: Georgia Southern 41-17 Louisiana Tech (Sun Belt); New Mexico 30-27 NDSU (MWC)
     # Sat: Wake Forest 34-31 Miami (ACC); Toledo 17-16 Buffalo (MAC); Georgia 34-17 Texas (SEC)
     # Sat: Indiana 31-21 UCLA (Big Ten); UTSA OT North Texas (American)
-    "Georgia":"12-1","Utah":"14-0","Notre Dame":"11-1","Miami":"11-2","Texas":"10-3",
-    "Tennessee":"10-2","Wake Forest":"12-1","Texas Tech":"11-3","BYU":"10-2","Indiana":"11-2",
+    # CFP field announced: 1-Georgia, 2-Utah, 3-Notre Dame, 4-Wake Forest (byes); 5-12 play first round Dec 18-19
+    "Georgia":"12-1","Utah":"13-0","Notre Dame":"11-1","Miami":"11-2","Texas":"10-3",
+    "Tennessee":"10-2","Wake Forest":"12-1","Texas Tech":"11-2","BYU":"10-2","Indiana":"11-2",
     "Iowa":"10-2","Alabama":"9-3","USC":"9-3","UCLA":"10-3","Arizona":"9-3",
     "Houston":"9-3","Oklahoma":"8-4","Ohio State":"8-4","Florida":"8-4","Liberty":"11-3",
-    "Washington":"8-4","Oregon":"8-4","Boise State":"12-2","Ole Miss":"8-4","Auburn":"8-4",
+    "Washington":"8-4","Oregon":"8-4","Boise State":"11-2","Ole Miss":"8-4","Auburn":"8-4",
     "Missouri":"7-5","Kentucky":"7-4","Memphis":"8-4","South Carolina":"7-4",
     "New Mexico":"11-2","LSU":"6-5","SMU":"7-4",
     # SEC
@@ -1574,11 +1576,13 @@ SCHEDULE = {
         G("D-III Seed 1","D-III Seed 32","12:00 PM","—","D-III Playoffs","Campus Sites","D-III"),
         G("D-III Seed 2","D-III Seed 31","12:00 PM","—","D-III Playoffs","Campus Sites","D-III"),
     ],
-    15: [  # CFP Round 1 — Dec 12 + Playoffs
-        G("CFP #5","CFP #4","12:00 PM","ESPN","CFP","Campus Site (Higher Seed)"),
-        G("CFP #6","CFP #3","3:30 PM","ABC","CFP","Campus Site (Higher Seed)"),
-        G("CFP #7","CFP #2","7:30 PM","ESPN","CFP","Campus Site (Higher Seed)"),
-        G("CFP #8","CFP #1","8:00 PM","NBC","CFP","Campus Site (Higher Seed)"),
+    15: [  # CFP Round 1 — Dec 18-19, 2026 (campus sites)
+        # Fri Dec 18
+        G("Indiana","BYU","8:00 PM","ESPN","CFP","LaVell Edwards Stadium, Provo UT"),  # #9 at #8
+        # Sat Dec 19
+        G("Iowa","Tennessee","12:00 PM","ABC","CFP","Neyland Stadium, Knoxville TN"),  # #11 at #6
+        G("Boise State","Texas","3:30 PM","TNT","CFP","Darrell K Royal Stadium, Austin TX"),  # #12 at #5
+        G("Texas Tech","Miami","7:30 PM","TNT","CFP","Hard Rock Stadium, Miami FL"),  # #10 at #7
         # FCS Quarterfinals
         G("FCS QF 1","FCS QF 8","12:00 PM","ESPN+","FCS Playoffs","Campus Sites","FCS"),
         G("FCS QF 2","FCS QF 7","12:00 PM","ESPN+","FCS Playoffs","Campus Sites","FCS"),

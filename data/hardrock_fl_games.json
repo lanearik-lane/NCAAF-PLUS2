@@ -1,18 +1,24 @@
 {
-  "captured_at": "2026-12-06T12:00:00.000Z",
-  "source": "Conference championship games (manually compiled — ESPN API blocked; auto-refresh pending proxy allowlist update)",
-  "week_start": "2026-11-30",
-  "week_end": "2026-12-06",
+  "captured_at": "2026-12-07T06:00:00.000Z",
+  "source": "CFP bracket + ESPN schedule (no FBS games Dec 7-13; showing CFP Round 1 Dec 18-19)",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-19",
   "matchups": [
-    {"teams": ["Texas Tech", "Utah"], "time": "Friday, 8:00 pm EDT"},
-    {"teams": ["Jacksonville State", "Liberty"], "time": "Friday, 6:00 pm EDT"},
-    {"teams": ["Louisiana Tech", "Georgia Southern"], "time": "Friday, 7:00 pm EDT"},
-    {"teams": ["San Diego State", "Boise State"], "time": "Friday, 8:00 pm EDT"},
-    {"teams": ["North Dakota St", "New Mexico"], "time": "Friday, 9:00 pm EDT"},
-    {"teams": ["Wake Forest", "Miami"], "time": "Saturday, 12:00 pm EDT"},
-    {"teams": ["Toledo", "Buffalo"], "time": "Saturday, 12:00 pm EDT"},
-    {"teams": ["Texas", "Georgia"], "time": "Saturday, 4:00 pm EDT"},
-    {"teams": ["North Texas", "UTSA"], "time": "Saturday, 8:00 pm EDT"},
-    {"teams": ["UCLA", "Indiana"], "time": "Saturday, 8:00 pm EDT"}
+    {
+      "teams": ["Indiana Hoosiers", "BYU Cougars"],
+      "time": "Friday, 8:00 pm EDT"
+    },
+    {
+      "teams": ["Iowa Hawkeyes", "Tennessee Volunteers"],
+      "time": "Saturday, 12:00 pm EDT"
+    },
+    {
+      "teams": ["Boise State Broncos", "Texas Longhorns"],
+      "time": "Saturday, 3:30 pm EDT"
+    },
+    {
+      "teams": ["Texas Tech Red Raiders", "Miami Hurricanes"],
+      "time": "Saturday, 7:30 pm EDT"
+    }
   ]
 }
