@@ -397,7 +397,7 @@ AP_RANKS = {
     "Boise State":21,"Ohio State":22,"Auburn":23,"Ole Miss":24,"New Mexico":25,
 }
 
-# ── TEAM RECORDS (updated weekly — going into Week 15, Dec 7) ──
+# ── TEAM RECORDS (updated weekly — going into Week 15, Dec 8) ──
 TEAM_RECORDS = {
     # All conference championship results final (Dec 4-5, 2026):
     # Fri: Utah 34-33 Texas Tech (Big 12); Boise St 28-17 SDSU (MWC); Jacksonville St 20-17 Liberty (C-USA)
