@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-06T21:12:59+00:00",
+  "imported_at": "2026-12-09T02:20:12+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -51818,8 +51818,15 @@
       "game_date": "2026-12-12",
       "title": "Navy vs Army Injury Report — Week 15",
       "reported": null,
-      "coverage": "pending",
-      "players": []
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Army",
+          "player": "Truman Brasfield Navy",
+          "position": "WR",
+          "status": "Out"
+        }
+      ]
     }
   ]
 }
