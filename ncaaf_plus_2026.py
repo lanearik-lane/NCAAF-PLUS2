@@ -397,7 +397,7 @@ AP_RANKS = {
     "Boise State":21,"Ohio State":22,"Auburn":23,"Ole Miss":24,"New Mexico":25,
 }
 
-# ── TEAM RECORDS (updated weekly — going into Week 15, Dec 8) ──
+# ── TEAM RECORDS (updated weekly — going into Week 15, Dec 10) ──
 TEAM_RECORDS = {
     # All conference championship results final (Dec 4-5, 2026):
     # Fri: Utah 34-33 Texas Tech (Big 12); Boise St 28-17 SDSU (MWC); Jacksonville St 20-17 Liberty (C-USA)
@@ -429,7 +429,7 @@ TEAM_RECORDS = {
     "Boston College":"5-7","Virginia Tech":"6-5",
     "Pittsburgh":"6-5","Syracuse":"5-7","North Carolina":"5-6","Georgia Tech":"3-9",
     # AAC
-    "Tulane":"6-5","Navy":"4-6","Army":"5-5","UAB":"6-5",
+    "Tulane":"6-5","Navy":"5-6","Army":"6-5","UAB":"6-5",
     "ECU":"7-4","USF":"6-5","UTSA":"11-2","Florida Atlantic":"7-4","Tulsa":"7-5",
     "Rice":"2-9","North Texas":"8-5","Charlotte":"1-10","Temple":"3-9",
     "South Florida":"6-5","East Carolina":"7-4",

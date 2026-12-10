@@ -1,34 +1,56 @@
 {
-  "captured_at": "2026-12-08T06:00:00.000Z",
-  "source": "CFP bracket + ESPN schedule (no FBS games Dec 7-13; showing CFP Round 1 Dec 18-19)",
-  "note": "ESPN API blocked in cloud runner; CFP first-round matchups restored from official CFP bracket. Seeds: (8)BYU vs (9)Indiana; (6)Tennessee vs (11)Iowa; (5)Texas vs (12)Boise State; (7)Miami vs (10)Texas Tech.",
+  "captured_at": "2026-12-10T06:00:00.000Z",
+  "source": "Army-Navy (Week 15) + CFP first round; compiled from web sources (ESPN API blocked in cloud runner)",
+  "note": "Only FBS game Dec 7-13 is Army-Navy (Sat Dec 12). CFP first round Dec 18-19 per sportsbrackets.net bracket; some outlets list Boise St-Texas as the Fri Dec 18 game instead of Indiana-BYU. Times use explicit dates so florida_board.board_date resolves them regardless of capture day.",
   "week_start": "2026-12-07",
   "week_end": "2026-12-19",
   "matchups": [
     {
-      "teams": ["Indiana Hoosiers", "BYU Cougars"],
-      "time": "Friday, 8:00 pm EDT",
+      "teams": [
+        "Navy Midshipmen",
+        "Army Black Knights"
+      ],
+      "time": "Dec 12, 3:00 pm EST",
+      "tv": "CBS",
+      "venue": "MetLife Stadium, East Rutherford NJ",
+      "note": "127th Army-Navy Game (Army designated home)"
+    },
+    {
+      "teams": [
+        "Indiana Hoosiers",
+        "BYU Cougars"
+      ],
+      "time": "Dec 18, 8:00 pm EST",
       "tv": "ESPN",
       "venue": "LaVell Edwards Stadium, Provo UT",
       "cfp_seeds": "9 at 8"
     },
     {
-      "teams": ["Iowa Hawkeyes", "Tennessee Volunteers"],
-      "time": "Saturday, 12:00 pm EDT",
+      "teams": [
+        "Iowa Hawkeyes",
+        "Tennessee Volunteers"
+      ],
+      "time": "Dec 19, 12:00 pm EST",
       "tv": "ABC/ESPN",
       "venue": "Neyland Stadium, Knoxville TN",
       "cfp_seeds": "11 at 6"
     },
     {
-      "teams": ["Boise State Broncos", "Texas Longhorns"],
-      "time": "Saturday, 3:30 pm EDT",
+      "teams": [
+        "Boise State Broncos",
+        "Texas Longhorns"
+      ],
+      "time": "Dec 19, 3:30 pm EST",
       "tv": "TNT/TBS/truTV",
       "venue": "Darrell K Royal Stadium, Austin TX",
       "cfp_seeds": "12 at 5"
     },
     {
-      "teams": ["Texas Tech Red Raiders", "Miami Hurricanes"],
-      "time": "Saturday, 7:30 pm EDT",
+      "teams": [
+        "Texas Tech Red Raiders",
+        "Miami Hurricanes"
+      ],
+      "time": "Dec 19, 7:30 pm EST",
       "tv": "TNT/TBS/truTV",
       "venue": "Hard Rock Stadium, Miami FL",
       "cfp_seeds": "10 at 7"
