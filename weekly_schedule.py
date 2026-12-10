@@ -13,7 +13,13 @@ def week_dates(week):
 
 def load_week(week, get, headers=None):
     start, end = week_dates(week)
-    tasks = [(group, division, start + dt.timedelta(days=i)) for group, division in GROUPS for i in range(7)]
+    return load_dates(tuple(start + dt.timedelta(days=i) for i in range(7)), get, headers)
+
+
+def load_dates(dates, get, headers=None):
+    """Fetch ESPN score metadata for the requested Eastern dates."""
+    dates = set(dates)
+    tasks = [(group, division, day) for group, division in GROUPS for day in sorted(dates)]
     def fetch(task):
         group, division, day = task
         try:
@@ -45,12 +51,14 @@ def load_week(week, get, headers=None):
                 away = next(c for c in comp['competitors'] if c['homeAway'] == 'away')
                 kickoff = dt.datetime.fromisoformat(event['date'].replace('Z', '+00:00'))
                 local = kickoff.astimezone(ET)
-                if not start <= local.date() <= end:
+                if local.date() not in dates:
                     continue
                 broadcasts = comp.get('broadcasts') or []
                 def record(c):
                     return (c.get('records') or [{}])[0].get('summary', '—')
                 events.setdefault(event['id'], {'away': away['team']['displayName'], 'home': home['team']['displayName'],
+                    'away_short': away['team'].get('shortDisplayName') or '',
+                    'home_short': home['team'].get('shortDisplayName') or '',
                     'away_id': str(away['team'].get('id', '')), 'home_id': str(home['team'].get('id', '')),
                     'time': local.strftime('%a %I:%M %p'), 'kickoff': kickoff.isoformat(),
                     'tv': (broadcasts[0].get('names') or ['—'])[0] if broadcasts else '—',

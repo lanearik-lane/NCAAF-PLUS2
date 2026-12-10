@@ -1,14 +1,15 @@
 """
 NCAAF+ 2026 — ALL DIVISIONS, ALL CONFERENCES
 FBS (138 teams) · FCS (128 teams) · D-II (160 teams) · D-III (244 teams)
-Live: ESPN + CFBD free APIs
-Fallback: Built-in complete schedule (FBS Weeks 0-15 + FCS + D-II + D-III)
+Slate: user-uploaded Hard Rock Bet Florida board only.
+ESPN may enrich matching games with scores.
 """
 import streamlit as st
 import requests, math, datetime, json
+from florida_upload import ET, TEMPLATE, board_dates, enrich_scores, parse_upload
 
 st.set_page_config(page_title="NCAAF+ 2026", page_icon="🏈", layout="wide")
-st.warning("Hard Rock Florida: games and scores come from ESPN. Lines, picks and grades below are unvalidated model estimates, not Florida sportsbook quotes or measured hit rates. Confirm availability and prices in Hard Rock Florida.")
+st.warning("Matchups come only from your uploaded Hard Rock Bet Florida board. ESPN may supply scores. Lines, picks and grades are model estimates, not sportsbook quotes or measured hit rates. Confirm availability and prices in Hard Rock Bet Florida.")
 
 st.markdown("""
 <style>
@@ -1641,11 +1642,10 @@ HEADS = {
 }
 
 @st.cache_data(ttl=120)
-def fetch_live(week_num):
-    """Load the entire selected calendar week, not only ESPN's current day."""
-    from weekly_schedule import load_week
-    result = load_week(week_num, requests.get, HEADS)  # daily-query loader v2
-    return result
+def fetch_scores(dates):
+    """Fetch optional ESPN metadata by the uploaded kickoff dates."""
+    from weekly_schedule import load_dates
+    return load_dates(dates, requests.get, HEADS)
 
 @st.cache_data(ttl=1800, show_spinner=False)
 def cached_research(away, home, venue, game_date, pred_key):
@@ -1752,7 +1752,7 @@ def research_ml_vote(away: str, home: str) -> dict:
 
 # ── SIDEBAR ───────────────────────────────────────────────────────────────
 with st.sidebar:
-    st.info("Hard Rock Florida • ESPN schedule • No sportsbook API key required")
+    st.info("Hard Rock Bet Florida • CSV upload • No sportsbook API key required")
     st.markdown("### 📅 2026-27 Season")
     now=datetime.datetime.now()
     st.markdown("<div style='font-size:.62rem;color:#64748b;line-height:2;margin-top:4px'>"
@@ -1791,121 +1791,62 @@ with st.sidebar:
 now=datetime.datetime.now()
 st.markdown(
     "<div class='hdr'><div class='brand'>NCAAF<sup>+</sup></div>"
-    "<div><div style='font-size:.6rem;color:#c8a800;font-weight:700;letter-spacing:1px'>HARD ROCK FLORIDA — LISTED MATCHUPS</div>"
+    "<div><div style='font-size:.6rem;color:#c8a800;font-weight:700;letter-spacing:1px'>HARD ROCK BET FLORIDA — UPLOADED MATCHUPS</div>"
     "<div style='font-size:.54rem;color:#4b5e78;text-transform:uppercase;letter-spacing:1px;margin-top:2px'>"
     "FBS · FCS · D-II · D-III · SP+ Smart Predictions · Weeks 0–15</div></div>"
     "<div style='display:inline-flex;align-items:center;gap:4px;background:#0a1f0a;border:1px solid #166534;"
     "border-radius:20px;padding:3px 9px;font-size:.56rem;color:#22c55e;font-weight:700;margin-left:10px'>"
-    "<span style='width:5px;height:5px;background:#22c55e;border-radius:50%;display:inline-block'></span>SCHEDULE</div>"
+    "<span style='width:5px;height:5px;background:#22c55e;border-radius:50%;display:inline-block'></span>BOARD UPLOAD</div>"
     "<div style='margin-left:auto;text-align:right'>"
     "<div style='font-size:.7rem;color:#f59e0b;font-weight:700'>"+now.strftime("%m/%d/%Y")+"</div>"
     "<div style='font-size:.54rem;color:#4b5e78;margin-top:2px'>CFP Champ · Jan 25, 2027 · Allegiant Stadium, Las Vegas</div>"
     "</div></div>",unsafe_allow_html=True)
 
-# ── WEEK SELECTOR ─────────────────────────────────────────────────────────
-WEEK_LABELS={
-    0:"Week 0 — Aug 29 (Season Opener)",1:"Week 1 — Sep 3–7 (Labor Day)",
-    2:"Week 2 — Sep 10–13",3:"Week 3 — Sep 17–20",4:"Week 4 — Sep 24–27",
-    5:"Week 5 — Oct 1–4",6:"Week 6 — Oct 8–11 (Red River)",7:"Week 7 — Oct 15–17",
-    8:"Week 8 — Oct 22–24",9:"Week 9 — Oct 29–Nov 1",10:"Week 10 — Nov 5–8",
-    11:"Week 11 — Nov 12–15",12:"Week 12 — Nov 19–22",
-    13:"Week 13 — Nov 26–29 (Rivalry Week)",14:"Week 14 — Dec 5–6 (Conf. Champs)",
-    15:"Week 15 — Dec 12+ (CFP & Playoffs)",
-}
+# ── UPLOADED BOARD ────────────────────────────────────────────────────────
+st.subheader("Hard Rock Bet Florida board")
+st.caption("Copy only matchups visible on your Florida board. Use school names, the 24-hour Eastern kickoff (YYYY-MM-DD HH:MM), and FBS, FCS, D-II, or D-III. This is a snapshot, not a live sportsbook feed.")
+st.download_button("Download CSV template", TEMPLATE, "hard-rock-florida-template.csv", "text/csv")
+uploaded_board = st.file_uploader("Upload your Hard Rock Bet Florida board (CSV)", type=["csv"])
+if uploaded_board is None:
+    st.info("No Florida board uploaded. No matchups are shown.")
+    st.stop()
 
-def cur_week():
-    today=datetime.date.today()
-    sched=[(0,datetime.date(2026,8,27)),(1,datetime.date(2026,9,3)),(2,datetime.date(2026,9,10)),
-           (3,datetime.date(2026,9,17)),(4,datetime.date(2026,9,24)),(5,datetime.date(2026,10,1)),
-           (6,datetime.date(2026,10,8)),(7,datetime.date(2026,10,15)),(8,datetime.date(2026,10,22)),
-           (9,datetime.date(2026,10,29)),(10,datetime.date(2026,11,5)),(11,datetime.date(2026,11,12)),
-           (12,datetime.date(2026,11,19)),(13,datetime.date(2026,11,26)),(14,datetime.date(2026,12,3)),
-           (15,datetime.date(2026,12,10))]
-    cur=0
-    for wk,start in sched:
-        if today>=start: cur=wk
-        else: break
-    return cur
-
-c1,c2,c3,c4 = st.columns([3,2,2,2])
-week_num = c1.selectbox("Week",list(range(16)),index=cur_week(),
-    format_func=lambda w:WEEK_LABELS.get(w,f"Week {w}"),label_visibility="collapsed")
-ou_f     = c2.selectbox("O/U",["All O/U","OVER","UNDER"],label_visibility="collapsed")
-grade_f  = c3.selectbox("Grade",["All Grades","A+ Only","A & Above","B & Above"],label_visibility="collapsed")
-div_f    = c4.selectbox("Division",["All","FBS","FCS","D-II","D-III"],label_visibility="collapsed")
-
-# ── LOAD SCHEDULE — Static PRIMARY, Live API for score updates ─────────────
-# Static schedule is always complete and reliable
-static_games = SCHEDULE.get(week_num, [])
-if st.button("Refresh schedule"):
-    fetch_live.clear()
-
-# Fetch real sportsbook lines (HardRock Bet / DraftKings) if API key provided
-live_odds_map = {}
-odds_src = ""
-# Try live API to get real-time scores (runs in background, doesn't block)
-live_score_map = {}
-api_src = "Built-in"
-using_live = False
-_err = None
-live_games, live_fcs_games = [], []
 try:
-    with st.spinner("🔄 Checking for live scores..."):
-        live_games, live_fcs_games, _src, _err = fetch_live(week_num)
-    if live_games or live_fcs_games:
-        using_live = True
-        api_src = "ESPN weekly schedule"
-        # Build score lookup from live data
-        for lg in live_games + live_fcs_games:
-            key = lg["away"]+"@"+lg["home"]
-            live_score_map[key] = {
-                "away_score": lg.get("away_score",""),
-                "home_score": lg.get("home_score",""),
-                "status": lg.get("status","scheduled"),
-                "away_rec": lg.get("away_rec",""),
-                "home_rec": lg.get("home_rec",""),
-            }
-except Exception as exc:
-    _err = "Schedule loader error: " + type(exc).__name__
+    all_games = parse_upload(uploaded_board.getvalue())
+except ValueError as exc:
+    st.error(f"Florida board not loaded: {exc}. No matchups are shown.")
+    st.stop()
 
-# Use ESPN live data if available, otherwise fall back to built-in SCHEDULE
-if using_live:
-    all_games = [dict(g) for g in live_games + live_fcs_games]
-    all_games.sort(key=lambda g: g.get("kickoff", "9999"))
-    # If ESPN returned games but none match our prediction DB, fall back to SCHEDULE
-    if all_games and not any(
-        smart_predict(g["away"], g["home"], False, week_num, allow_baseline=True)
-        for g in all_games[:3]
-    ):
-        all_games = [dict(g) for g in SCHEDULE.get(week_num, [])]
-        api_src = "Built-in schedule (ESPN names unmatched)"
-        using_live = False
-else:
-    # Fall back to static schedule — always shows the correct slate
-    all_games = [dict(g) for g in SCHEDULE.get(week_num, [])]
-    api_src = "Built-in schedule"
+if not all_games:
+    st.info("The uploaded Florida board has no matchups.")
+    st.stop()
 
-# Overlay live scores onto static games
-for g in all_games:
-    key = g["away"]+"@"+g["home"]
-    if key in live_score_map:
-        g.update(live_score_map[key])
+if st.button("Refresh ESPN scores"):
+    fetch_scores.clear()
 
-# Split by division
-DIV_ORDER = ["FBS","FCS","D-II","D-III"]
-div_games = {d:[g for g in all_games if g.get("div","FBS")==d] for d in DIV_ORDER}
+try:
+    with st.spinner("Checking ESPN for scores on uploaded matchups…"):
+        score_games, more_score_games, _, score_warning = fetch_scores(board_dates(all_games))
+    all_games = enrich_scores(all_games, score_games + more_score_games)
+except Exception:
+    score_warning = "ESPN scores could not be loaded."
+if score_warning and ("failed" in score_warning or "could not" in score_warning):
+    st.caption("Some ESPN scores may be unavailable. Your uploaded matchups are unchanged.")
 
-# ── CACHED PREDICTIONS ────────────────────────────────────────────────────
-@st.cache_data(ttl=3600)
-def all_preds(week_num):
-    preds={}
-    model_version = 3  # Invalidate predictions after name and score corrections.
-    for g in SCHEDULE.get(week_num,[]):
-        if "TBD" not in g["away"] and "TBD" not in g["home"] and "CFP" not in g["away"] and "Seed" not in g["away"]:
-            preds[g["away"]+"@"+g["home"]]=smart_predict(g["away"],g["home"],g.get("neutral",False),week_num)
-    return preds
+c1, c2, c3 = st.columns(3)
+ou_f = c1.selectbox("O/U", ["All O/U", "OVER", "UNDER"])
+grade_f = c2.selectbox("Grade", ["All Grades", "A+ Only", "A & Above", "B & Above"])
+div_f = c3.selectbox("Division", ["All", "FBS", "FCS", "D-II", "D-III"])
 
-pred_cache = all_preds(week_num)
+DIV_ORDER = ["FBS", "FCS", "D-II", "D-III"]
+div_games = {d: [g for g in all_games if g["div"] == d] for d in DIV_ORDER}
+
+
+def model_week(game):
+    local = datetime.datetime.fromisoformat(game["kickoff"]).astimezone(ET).date()
+    return max(0, min(15, (local - datetime.date(2026, 8, 24)).days // 7))
+
+
 from injury_model import apply_injuries
 from fbs_ratings import predict as predict_fbs, DATA as FBS_RATING_DATA
 from kickoff_import import load_import
@@ -1952,31 +1893,17 @@ with st.expander("Injury inputs · recalculate predictions"):
 injury_rows = [row for row in injury_inputs.to_dict("records") if pd.notna(pd.to_numeric(row.get("Impact points"), errors="coerce")) and float(row["Impact points"]) > 0]
 
 
-def get_pred(away, home, neutral=False):
-    key=away+"@"+home
+def get_pred(game):
+    away, home, neutral = game["away"], game["home"], game["neutral"]
+    week_num = model_week(game)
     if "TBD" in away or "TBD" in home or "CFP" in away or "Seed" in away:
         return None
-    p = pred_cache.get(key) or smart_predict(away, home, neutral, week_num)
+    p = smart_predict(away, home, neutral, week_num)
     if p is None:
         p = smart_predict(away, home, neutral, week_num, allow_baseline=True)
         p.update(mlC=-1, spC=-1, ttC=-1,
                  txt="Limited-data baseline only: missing team ratings were replaced with generic inputs. Moneyline, spread and total below are illustrative estimates; not rated recommendations or Hard Rock Florida lines.",
                  pos=["Baseline estimates shown"], neg=["Missing team ratings", "PASS — not a rated recommendation"], mv="Limited data", sp_p=0)
-    # Overlay real sportsbook lines (HardRock Bet) when available
-    lo = live_odds_map.get(key)
-    if lo and p:
-        p = dict(p)
-        if lo.get("ml_away") is not None:
-            p["ml_away"] = lo["ml_away"]
-        if lo.get("ml_home") is not None:
-            p["ml_home"] = lo["ml_home"]
-        if lo.get("sp_away") is not None:
-            p["sp_away"] = lo["sp_away"]
-            p["sp_home"] = lo.get("sp_home", -lo["sp_away"])
-        if lo.get("total") is not None:
-            p["total"] = lo["total"]
-        p["odds_src"] = lo.get("bookmaker","Live")
-    game = next((g for g in all_games if g["away"] == away and g["home"] == home), None)
     if p and game and game.get("div") == "FBS":
         p = predict_fbs(p, away, home, neutral)
     return apply_injuries(p, away, home, injury_rows) if p else None
@@ -1984,26 +1911,19 @@ def get_pred(away, home, neutral=False):
 st.caption("Model grades use built-in ratings, not verified current sportsbook prices. Moneyline grades are capped below A+; spread and total grades are capped at B pending validation. Missing ratings produce PASS with explicitly labeled generic baseline estimates.")
 
 # ── STATS ─────────────────────────────────────────────────────────────────
-valid_preds=[get_pred(g["away"],g["home"],g.get("neutral",False)) for g in all_games]
+valid_preds=[get_pred(g) for g in all_games]
 valid_preds=[p for p in valid_preds if p]
 overs=sum(1 for p in valid_preds if p["ou"]=="OVER")
 avg_t=f"{sum(p['total'] for p in valid_preds)/len(valid_preds):.1f}" if valid_preds else "—"
 sharp_c=sum(1 for p in valid_preds if "Sharp" in p["mv"])
 ap_c=sum(1 for p in valid_preds if grade(p["mlC"])[0]=="A+")
-if odds_src:
-    src_html = "<span class='src-badge src-live'>🎲 HardRock Bet Lines</span>"
-elif using_live:
-    src_html = "<span class='src-badge src-live'>● ESPN Live</span>"
-else:
-    src_html = "<span class='src-badge src-static'>Schedule unavailable</span>"
-
 fbs_ct=len(div_games["FBS"]); fcs_ct=len(div_games["FCS"])
 d2_ct=len(div_games["D-II"]); d3_ct=len(div_games["D-III"])
 total_ct=fbs_ct+fcs_ct+d2_ct+d3_ct
 
 st.markdown(
     "<div class='stats-row'>"
-    f"<div class='stat-box'><div class='stat-n' style='color:#c8a800'>{WEEK_LABELS[week_num].split(' — ')[0]}</div><div class='stat-l'>{src_html}</div></div>"
+    "<div class='stat-box'><div class='stat-n' style='color:#c8a800'>CSV</div><div class='stat-l'>Uploaded Florida board</div></div>"
     f"<div class='stat-box'><div class='stat-n' style='color:#f59e0b'>{total_ct}</div><div class='stat-l'>Total Games</div></div>"
     f"<div class='stat-box'><div class='stat-n' style='color:#f59e0b'>{fbs_ct}</div><div class='stat-l'>FBS</div></div>"
     f"<div class='stat-box'><div class='stat-n' style='color:#38bdf8'>{fcs_ct}</div><div class='stat-l'>FCS</div></div>"
@@ -2019,9 +1939,10 @@ st.caption("FBS predictions use all 138 CollegeFootballRatings teams: source upd
 st.subheader("Strongest rated moneyline leans")
 lean_rows = []
 for game in all_games:
-    if game.get("status") not in ("scheduled", "STATUS_SCHEDULED"):
+    if (datetime.datetime.fromisoformat(game["kickoff"]) <= datetime.datetime.now(datetime.timezone.utc)
+        or game.get("status") not in ("scheduled", "STATUS_SCHEDULED")):
         continue
-    prediction = get_pred(game["away"], game["home"], game.get("neutral", False))
+    prediction = get_pred(game)
     if prediction and prediction["mlC"] >= 58:
         lean_rows.append({"Game": game["away"] + " at " + game["home"],
                           "Kickoff (ET)": game["time"],
@@ -2096,7 +2017,7 @@ def render_div(div):
     filtered = []
     for g in games:
         if "TBD" in g["away"] or "Seed" in g["away"] or "CFP" in g["away"]: continue
-        p = get_pred(g["away"], g["home"], g.get("neutral",False))
+        p = get_pred(g)
         if not p:
             if grade_f == "All Grades" and ou_f == "All O/U":
                 st.info(g["away"] + " at " + g["home"] + " · " + g["time"] + " ET · PASS — missing team ratings")
@@ -2300,7 +2221,7 @@ def render_div(div):
                         "<span class='"+rec_cls+"'>"+g["away"]+" "+str(a_wins)+"–"+str(h_wins)+" "+g["home"]+"</span></div>"
                         +rows+"</div>")
 
-                hp=make_half_preds(g["away"],g["home"],p,week_num)
+                hp=make_half_preds(g["away"],g["home"],p,model_week(g))
                 h1spG,h1spC=grade(hp["h1_spC"]); h1tG,h1tC=grade(hp["h1_totC"]); h1wG,h1wC=grade(hp["h1_winC"])
                 h2spG,h2spC=grade(hp["h2_spC"]); h2tG,h2tC=grade(hp["h2_totC"]); h2wG,h2wC=grade(hp["h2_winC"])
                 h1ou_cls="over-c" if hp["h1_ou"]=="OVER" else "under-c"
@@ -2365,8 +2286,5 @@ def render_div(div):
                 st.markdown(row+full_card, unsafe_allow_html=True)
 
 render_div(div_f)
-
-if not any(div_games.values()) and not _err:
-    st.info("ESPN returned no fixtures for the selected calendar week.")
 
 st.markdown("<div style='height:30px'></div>",unsafe_allow_html=True)
