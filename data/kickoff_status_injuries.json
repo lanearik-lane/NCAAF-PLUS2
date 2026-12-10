@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-09T16:04:55+00:00",
+  "imported_at": "2026-12-10T23:49:41+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -51840,6 +51840,14 @@
       "url": "https://kickoffstatus.com/games/2026-12-15-kennesaw-state-at-tulsa/",
       "game_date": "2026-12-15",
       "title": "Kennesaw State vs Tulsa Injury Report — Week 16",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-16-south-alabama-at-fresno-state/",
+      "game_date": "2026-12-16",
+      "title": "South Alabama vs Fresno State Injury Report — Week 16",
       "reported": null,
       "coverage": "pending",
       "players": []
