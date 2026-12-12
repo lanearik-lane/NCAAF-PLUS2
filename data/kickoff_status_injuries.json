@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-10T23:49:41+00:00",
+  "imported_at": "2026-12-12T07:27:18+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -51816,7 +51816,7 @@
     {
       "url": "https://kickoffstatus.com/games/2026-12-12-navy-at-army/",
       "game_date": "2026-12-12",
-      "title": "Navy vs Army Injury Report — Week 15",
+      "title": "Navy vs Army Injury Report — Army-Navy Week",
       "reported": null,
       "coverage": "report",
       "players": [
@@ -51831,26 +51831,225 @@
     {
       "url": "https://kickoffstatus.com/games/2026-12-15-buffalo-at-north-texas/",
       "game_date": "2026-12-15",
-      "title": "Buffalo vs North Texas Injury Report — Week 16",
+      "title": "Buffalo vs North Texas Injury Report — Frisco Football Classic",
       "reported": null,
-      "coverage": "pending",
-      "players": []
+      "coverage": "report",
+      "players": [
+        {
+          "team": "North Texas",
+          "player": "Tayven Jackson North Texas",
+          "position": "QB",
+          "status": "Questionable"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-12-15-kennesaw-state-at-tulsa/",
       "game_date": "2026-12-15",
-      "title": "Kennesaw State vs Tulsa Injury Report — Week 16",
+      "title": "Kennesaw State vs Tulsa Injury Report — IS4S Salute to Veterans Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Tulsa",
+          "player": "Devin Robinson Tulsa",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Tulsa",
+          "player": "Tyson Williams Tulsa",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Tulsa",
+          "player": "Aquavious Dunbar Tulsa",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Tulsa",
+          "player": "Baylor Hayes Tulsa",
+          "position": "QB",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Tulsa",
+          "player": "Rickie Collins Kennesaw State",
+          "position": "QB",
+          "status": "Questionable"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-16-south-alabama-at-fresno-state/",
+      "game_date": "2026-12-16",
+      "title": "South Alabama vs Fresno State Injury Report — TransPerfect San Juan Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Fresno State",
+          "player": "Andrew Hines South Alabama",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Fresno State",
+          "player": "Logan Goodspeed Fresno State",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Fresno State",
+          "player": "Martin Owusu Fresno State",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Fresno State",
+          "player": "Mordecai Hines Fresno State",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Fresno State",
+          "player": "Jamal Siler South Alabama",
+          "position": "IOL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Fresno State",
+          "player": "Ethan Hubbard South Alabama",
+          "position": "OT",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Fresno State",
+          "player": "Ethan Tierney Fresno State",
+          "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-18-cincinnati-at-alabama/",
+      "game_date": "2026-12-18",
+      "title": "Cincinnati vs Alabama Injury Report — Union Home Mortgage Gasparilla Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Alabama",
+          "player": "Dre Kirkpatrick Jr. Alabama",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Alabama",
+          "player": "Zabien Brown Alabama",
+          "position": "CB",
+          "status": "Out — Nfl Draft Opt-Out Reported"
+        },
+        {
+          "team": "Alabama",
+          "player": "Austin Mack Alabama",
+          "position": "QB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Alabama",
+          "player": "AK Dear Alabama",
+          "position": "RB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Alabama",
+          "player": "Ryan Coleman-Williams Alabama",
+          "position": "WR",
+          "status": "Out — Nfl Draft Opt-Out Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-18-indiana-at-byu/",
+      "game_date": "2026-12-18",
+      "title": "Indiana at BYU Injury Report — CFP First Round",
       "reported": null,
       "coverage": "pending",
       "players": []
     },
     {
-      "url": "https://kickoffstatus.com/games/2026-12-16-south-alabama-at-fresno-state/",
-      "game_date": "2026-12-16",
-      "title": "South Alabama vs Fresno State Injury Report — Week 16",
+      "url": "https://kickoffstatus.com/games/2026-12-18-uconn-at-florida-atlantic/",
+      "game_date": "2026-12-18",
+      "title": "UConn at Florida Atlantic Injury Report — CURE Auto Insurance Boca Raton Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Florida Atlantic",
+          "player": "Josh Roberts Florida Atlantic",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-19-boise-state-at-texas/",
+      "game_date": "2026-12-19",
+      "title": "Boise State at Texas Injury Report — CFP First Round",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Texas",
+          "player": "Cam Jamerson Boise State",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Texas",
+          "player": "Hayward Howard Jr. Texas",
+          "position": "CB",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Texas",
+          "player": "Wardell Mack Texas",
+          "position": "CB",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Texas",
+          "player": "Ty'Anthony Smith Texas",
+          "position": "LB",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-19-iowa-at-tennessee/",
+      "game_date": "2026-12-19",
+      "title": "Iowa at Tennessee Injury Report — CFP First Round",
       "reported": null,
       "coverage": "pending",
       "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-19-texas-tech-at-miami/",
+      "game_date": "2026-12-19",
+      "title": "Texas Tech at Miami Injury Report — CFP First Round",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Miami",
+          "player": "Cam Vaughn Miami",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
     }
   ]
 }
