@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-12T07:27:18+00:00",
+  "imported_at": "2026-12-13T12:18:04+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -52046,6 +52046,84 @@
         {
           "team": "Miami",
           "player": "Cam Vaughn Miami",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-21-app-state-at-middle-tennessee/",
+      "game_date": "2026-12-21",
+      "title": "App State vs Middle Tennessee Injury Report — Myrtle Beach Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "App State",
+          "player": "Roman Gagliano Middle Tennessee",
+          "position": "QB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "App State",
+          "player": "Sam Pickett App State",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-21-western-michigan-at-texas-state/",
+      "game_date": "2026-12-21",
+      "title": "Western Michigan vs Texas State Injury Report — Famous Idaho Potato Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Texas State",
+          "player": "Josh Franklin Western Michigan",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Texas State",
+          "player": "Jo'Laison Landry Texas State",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Texas State",
+          "player": "Dieter Kelly Western Michigan",
+          "position": "K",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Texas State",
+          "player": "Lolo Mataele Western Michigan",
+          "position": "RB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Texas State",
+          "player": "Daeh McCullough Western Michigan",
+          "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Texas State",
+          "player": "Joey Pope Western Michigan",
+          "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Texas State",
+          "player": "Micah Davis Western Michigan",
+          "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Texas State",
+          "player": "Kylen Evans Texas State",
           "position": "WR",
           "status": "Out — Transfer Portal Reported"
         }
