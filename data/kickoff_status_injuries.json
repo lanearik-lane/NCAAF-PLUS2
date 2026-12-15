@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-14T04:11:45+00:00",
+  "imported_at": "2026-12-15T16:28:56+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -52244,6 +52244,88 @@
       "reported": null,
       "coverage": "pending",
       "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-23-liberty-at-new-mexico/",
+      "game_date": "2026-12-23",
+      "title": "Liberty vs New Mexico Injury Report — Frisco Bowl",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-23-louisiana-at-jacksonville-state/",
+      "game_date": "2026-12-23",
+      "title": "Louisiana vs Jacksonville State Injury Report — AWM New Orleans Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Jacksonville State",
+          "player": "Brent Gordon Jr. Louisiana",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Ashton Wright Louisiana",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Caden Creel Jacksonville State",
+          "position": "QB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "JJ Garner Louisiana",
+          "position": "RB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Caden Jensen Louisiana",
+          "position": "TE",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-23-stanford-at-oregon-state/",
+      "game_date": "2026-12-23",
+      "title": "Stanford vs Oregon State Injury Report — San Diego County Credit Union Poinsettia Bowl",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-23-utsa-at-air-force/",
+      "game_date": "2026-12-23",
+      "title": "UTSA vs Air Force Injury Report — Lockheed Martin Armed Forces Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Air Force",
+          "player": "Davion Hurth UTSA",
+          "position": "IOL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Air Force",
+          "player": "A'Marion Breland UTSA",
+          "position": "OT",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Air Force",
+          "player": "Calix Lemp Air Force",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
     }
   ]
 }
