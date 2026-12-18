@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-17T19:35:15+00:00",
+  "imported_at": "2026-12-18T04:30:18+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -52559,6 +52559,152 @@
           "team": "Tulane",
           "player": "Justin Popovich Wyoming",
           "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-26-illinois-at-north-carolina/",
+      "game_date": "2026-12-26",
+      "title": "Illinois vs North Carolina Injury Report — Duke's Mayo Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "North Carolina",
+          "player": "Xavier Scott Illinois",
+          "position": "CB",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "North Carolina",
+          "player": "Kayden Bennett Illinois",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "North Carolina",
+          "player": "Brandon Hansen Illinois",
+          "position": "OT",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "North Carolina",
+          "player": "Michael Clayton II Illinois",
+          "position": "QB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "North Carolina",
+          "player": "Jakob Weatherspoon North Carolina",
+          "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "North Carolina",
+          "player": "Matthew Bailey Illinois",
+          "position": "SAF",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "North Carolina",
+          "player": "Collin Dixon Illinois",
+          "position": "WR",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-26-james-madison-at-pitt/",
+      "game_date": "2026-12-26",
+      "title": "James Madison vs Pitt Injury Report — Wasabi Fenway Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Pitt",
+          "player": "Jaeden Moore Pitt",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Pitt",
+          "player": "Gannon Weathersby James Madison",
+          "position": "LB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Pitt",
+          "player": "Michael Scott James Madison",
+          "position": "WR/RS",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-26-marshall-at-central-michigan/",
+      "game_date": "2026-12-26",
+      "title": "Marshall vs Central Michigan Injury Report — 68 Ventures Bowl",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-26-minnesota-at-ucf/",
+      "game_date": "2026-12-26",
+      "title": "Minnesota vs UCF Injury Report — Cactus Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "UCF",
+          "player": "Antione Jackson UCF",
+          "position": "CB",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "UCF",
+          "player": "Drake Lindsey Minnesota",
+          "position": "QB",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "UCF",
+          "player": "Zahir Rainer Minnesota",
+          "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "UCF",
+          "player": "Jacob Simpson Minnesota",
+          "position": "TE",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-26-virginia-at-northwestern/",
+      "game_date": "2026-12-26",
+      "title": "Virginia vs Northwestern Injury Report — Bad Boy Mowers Pinstripe Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Northwestern",
+          "player": "Noah Vaughn Virginia",
+          "position": "RB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Northwestern",
+          "player": "Peyton Lewis Virginia",
+          "position": "RB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Northwestern",
+          "player": "Keke Adams Virginia",
+          "position": "SAF",
           "status": "Out — Transfer Portal Reported"
         }
       ]
