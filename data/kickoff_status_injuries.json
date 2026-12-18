@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-18T04:30:18+00:00",
+  "imported_at": "2026-12-18T16:41:42+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -51986,7 +51986,13 @@
           "team": "Alabama",
           "player": "Yhonzae Pierre Alabama",
           "position": "EDGE",
-          "status": "Out — Nfl Draft Opt-Out Reported"
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "Alabama",
+          "player": "Caleb Woodson Alabama",
+          "position": "LB",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
         },
         {
           "team": "Alabama",
@@ -52046,6 +52052,18 @@
           "player": "Josh Roberts Florida Atlantic",
           "position": "EDGE",
           "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Dominique Henry Florida Atlantic",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Easton Messer Florida Atlantic",
+          "position": "WR",
+          "status": "Out"
         }
       ]
     },
@@ -52144,12 +52162,6 @@
           "team": "Miami",
           "player": "Jamarn Grant II Texas Tech",
           "position": "SAF",
-          "status": "Out — Transfer Portal Reported"
-        },
-        {
-          "team": "Miami",
-          "player": "Cole McConathy II Miami",
-          "position": "TE",
           "status": "Out — Transfer Portal Reported"
         },
         {
