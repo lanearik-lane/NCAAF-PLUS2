@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-19T16:41:33+00:00",
+  "imported_at": "2026-12-20T04:06:26+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -52723,6 +52723,72 @@
           "team": "Northwestern",
           "player": "Keke Adams Virginia",
           "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-28-army-at-virginia-tech/",
+      "game_date": "2026-12-28",
+      "title": "Army vs Virginia Tech Injury Report — Freedom Mortgage Military Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Virginia Tech",
+          "player": "Javion Hilson Virginia Tech",
+          "position": "DE",
+          "status": "Out — Opt-Out Confirmed"
+        },
+        {
+          "team": "Virginia Tech",
+          "player": "Kemari Copeland Virginia Tech",
+          "position": "DT",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "Virginia Tech",
+          "player": "Logan Howland Virginia Tech",
+          "position": "OL",
+          "status": "Out — Opt-Out Confirmed"
+        },
+        {
+          "team": "Virginia Tech",
+          "player": "Tyler Mason Virginia Tech",
+          "position": "RB",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Virginia Tech",
+          "player": "Ayden Greene Virginia Tech",
+          "position": "WR",
+          "status": "Out — Transfer Portal Confirmed"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-28-duke-at-arizona/",
+      "game_date": "2026-12-28",
+      "title": "Duke vs Arizona Injury Report — The Onion Holiday Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Arizona",
+          "player": "David Anderson Duke",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Arizona",
+          "player": "Tyler Powell Arizona",
+          "position": "TE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Arizona",
+          "player": "Rodney Gallagher III Arizona",
+          "position": "WR",
           "status": "Out — Transfer Portal Reported"
         }
       ]
