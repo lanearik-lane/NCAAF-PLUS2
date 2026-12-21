@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-20T04:06:26+00:00",
+  "imported_at": "2026-12-21T04:39:18+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -52790,6 +52790,117 @@
           "player": "Rodney Gallagher III Arizona",
           "position": "WR",
           "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-29-east-carolina-at-south-carolina/",
+      "game_date": "2026-12-29",
+      "title": "East Carolina vs South Carolina Injury Report — JLab Birmingham Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "South Carolina",
+          "player": "Vicari Swain South Carolina",
+          "position": "CB",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "South Carolina",
+          "player": "Dylan Stewart South Carolina",
+          "position": "EDGE",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "South Carolina",
+          "player": "Fred \"JayR\" Johnson South Carolina",
+          "position": "LB",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "South Carolina",
+          "player": "Jacarrius Peak South Carolina",
+          "position": "OL",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-29-houston-at-oregon/",
+      "game_date": "2026-12-29",
+      "title": "Houston vs Oregon Injury Report — Valero Alamo Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Oregon",
+          "player": "Kenzy West Houston",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Oregon",
+          "player": "A.J. Pugliano Oregon",
+          "position": "TE",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-29-oklahoma-state-at-clemson/",
+      "game_date": "2026-12-29",
+      "title": "Oklahoma State vs Clemson Injury Report — Pop-Tarts Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Clemson",
+          "player": "Ashton Hampton Clemson",
+          "position": "CB",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "Clemson",
+          "player": "Will Heldt Clemson",
+          "position": "EDGE",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "Clemson",
+          "player": "Ronan O'Connell Clemson",
+          "position": "OG",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Clemson",
+          "player": "Brayden Jacobs Clemson",
+          "position": "OT",
+          "status": "Out"
+        },
+        {
+          "team": "Clemson",
+          "player": "Drew Mestemaker Oklahoma State",
+          "position": "QB",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "Clemson",
+          "player": "Jarvis Green Clemson",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Clemson",
+          "player": "Peyton Streko Clemson",
+          "position": "RB",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Clemson",
+          "player": "Tristan Smith Clemson",
+          "position": "WR",
+          "status": "Out"
         }
       ]
     }
