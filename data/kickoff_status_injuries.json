@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-21T04:39:18+00:00",
+  "imported_at": "2026-12-21T12:43:34+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -52328,12 +52328,6 @@
           "player": "Plas Johnson Arizona State",
           "position": "WR",
           "status": "Out — Transfer Portal Reported"
-        },
-        {
-          "team": "Washington",
-          "player": "Reed Harris Arizona State",
-          "position": "WR",
-          "status": "Out — Nfl Draft Opt-Out Reported"
         }
       ]
     },
