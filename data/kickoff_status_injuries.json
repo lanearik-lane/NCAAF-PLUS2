@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-21T12:43:34+00:00",
+  "imported_at": "2026-12-21T21:31:26+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -52197,7 +52197,7 @@
       "url": "https://kickoffstatus.com/games/2026-12-21-western-michigan-at-texas-state/",
       "game_date": "2026-12-21",
       "title": "Western Michigan vs Texas State Injury Report — Famous Idaho Potato Bowl",
-      "reported": null,
+      "reported": "Mon Dec 21, 10:30 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -52259,6 +52259,144 @@
           "player": "Kylen Evans Texas State",
           "position": "WR",
           "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Joshua Franklin",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "August Johanningsmeier",
+          "position": "DE",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Austin Alexander",
+          "position": "DE",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Noah Bishop",
+          "position": "DE",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Scoop Gardner Jr.",
+          "position": "DE",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Brenden Anes",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Jermar McCarter",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Justyce Betts",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Jeremy Schleicher",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Ryan Westrich",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Broc Lowry",
+          "position": "QB",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Trey Petty",
+          "position": "QB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Jalen Buckley",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "JR Hays",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Ofa \"Lolo\" Mataele",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Braden Steely",
+          "position": "S",
+          "status": "Questionable"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Daeh McCullough",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Joey Pope",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Micah Davis",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Enese Tonga",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Aveion Chenault",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Emazon Littlejohn",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Harper Hughes",
+          "position": "WR",
+          "status": "Questionable"
         }
       ]
     },
@@ -52328,6 +52466,12 @@
           "player": "Plas Johnson Arizona State",
           "position": "WR",
           "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Washington",
+          "player": "Reed Harris Arizona State",
+          "position": "WR",
+          "status": "Out — Nfl Draft Opt-Out Reported"
         }
       ]
     },
