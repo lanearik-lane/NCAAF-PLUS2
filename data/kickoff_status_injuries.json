@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-21T21:31:26+00:00",
+  "imported_at": "2026-12-22T03:06:14+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -53039,6 +53039,134 @@
           "player": "Tristan Smith Clemson",
           "position": "WR",
           "status": "Out"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-30-louisville-at-auburn/",
+      "game_date": "2026-12-30",
+      "title": "Louisville vs Auburn Injury Report — TaxSlayer Gator Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Auburn",
+          "player": "Tayon Holloway Louisville",
+          "position": "CB",
+          "status": "Out — Opt-Out Confirmed"
+        },
+        {
+          "team": "Auburn",
+          "player": "Clev Lubin Louisville",
+          "position": "EDGE",
+          "status": "Out — Opt-Out Confirmed"
+        },
+        {
+          "team": "Auburn",
+          "player": "Chris Jones Jr. Louisville",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Auburn",
+          "player": "Ellis McAdoo Louisville",
+          "position": "IOL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Auburn",
+          "player": "Eryx Daugherty Louisville",
+          "position": "IOL",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Auburn",
+          "player": "Connor Gibbs Auburn",
+          "position": "K",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Auburn",
+          "player": "Ben Perry Louisville",
+          "position": "LB",
+          "status": "Out — Opt-Out Confirmed"
+        },
+        {
+          "team": "Auburn",
+          "player": "Xavier Atkins Auburn",
+          "position": "LB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Auburn",
+          "player": "Naeer Jackson Louisville",
+          "position": "OT",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Auburn",
+          "player": "Bryson Washington Auburn",
+          "position": "RB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Auburn",
+          "player": "Fred Gaskin III Auburn",
+          "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Auburn",
+          "player": "Micah Rice Louisville",
+          "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Auburn",
+          "player": "Tre Richardson Louisville",
+          "position": "WR",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-30-miami-at-utah/",
+      "game_date": "2026-12-30",
+      "title": "Miami vs Utah Injury Report — CFP Quarterfinal · Fiesta Bowl",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-30-penn-state-at-kentucky/",
+      "game_date": "2026-12-30",
+      "title": "Penn State vs Kentucky Injury Report — Liberty Mutual Music City Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Kentucky",
+          "player": "Audavion Collins Penn State",
+          "position": "CB",
+          "status": "Out — Opt-Out Confirmed"
+        },
+        {
+          "team": "Kentucky",
+          "player": "Tony Rojas Penn State",
+          "position": "LB",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "Kentucky",
+          "player": "Anthony Donkoh Penn State",
+          "position": "OT",
+          "status": "Out — Nfl Draft Opt-Out Reported"
+        },
+        {
+          "team": "Kentucky",
+          "player": "Andrew Rappleyea Penn State",
+          "position": "TE",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
         }
       ]
     }
