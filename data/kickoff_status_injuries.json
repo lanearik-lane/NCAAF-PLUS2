@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-22T03:06:14+00:00",
+  "imported_at": "2026-12-22T18:55:11+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -52262,140 +52262,140 @@
         },
         {
           "team": "Western Michigan",
-          "player": "Joshua Franklin",
-          "position": "DB",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
           "player": "August Johanningsmeier",
-          "position": "DE",
+          "position": "",
           "status": "Out"
         },
         {
           "team": "Western Michigan",
           "player": "Austin Alexander",
-          "position": "DE",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Noah Bishop",
-          "position": "DE",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Scoop Gardner Jr.",
-          "position": "DE",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Brenden Anes",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Jermar McCarter",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Justyce Betts",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Jeremy Schleicher",
-          "position": "OL",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Ryan Westrich",
-          "position": "OL",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Broc Lowry",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Trey Petty",
-          "position": "QB",
-          "status": "Questionable"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Jalen Buckley",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "JR Hays",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Ofa \"Lolo\" Mataele",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Braden Steely",
-          "position": "S",
-          "status": "Questionable"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Daeh McCullough",
-          "position": "S",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Joey Pope",
-          "position": "S",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Micah Davis",
-          "position": "S",
-          "status": "Out"
-        },
-        {
-          "team": "Western Michigan",
-          "player": "Enese Tonga",
-          "position": "TE",
+          "position": "",
           "status": "Out"
         },
         {
           "team": "Western Michigan",
           "player": "Aveion Chenault",
-          "position": "WR",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Braden Steely",
+          "position": "",
+          "status": "Questionable"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Brenden Anes",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Broc Lowry",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Daeh McCullough",
+          "position": "",
           "status": "Out"
         },
         {
           "team": "Western Michigan",
           "player": "Emazon Littlejohn",
-          "position": "WR",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Enese Tonga",
+          "position": "",
           "status": "Out"
         },
         {
           "team": "Western Michigan",
           "player": "Harper Hughes",
-          "position": "WR",
+          "position": "",
+          "status": "Questionable"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Jalen Buckley",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Jeremy Schleicher",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Jermar McCarter",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Joey Pope",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Joshua Franklin",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "JR Hays",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Justyce Betts",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Micah Davis",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Noah Bishop",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Ofa \"Lolo\" Mataele",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Ryan Westrich",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Scoop Gardner Jr.",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Western Michigan",
+          "player": "Trey Petty",
+          "position": "",
           "status": "Questionable"
         }
       ]
@@ -52407,6 +52407,18 @@
       "reported": null,
       "coverage": "report",
       "players": [
+        {
+          "team": "Washington",
+          "player": "Albert Smith III Arizona State",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Washington",
+          "player": "Devin Hyde Washington",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
         {
           "team": "Washington",
           "player": "Salesi Manu Arizona State",
@@ -52421,8 +52433,20 @@
         },
         {
           "team": "Washington",
+          "player": "Jacob Manu Washington",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Washington",
           "player": "Lee Fuimaono Arizona State",
           "position": "LB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Washington",
+          "player": "Jalen Klemm Arizona State",
+          "position": "OT",
           "status": "Out — Transfer Portal Reported"
         },
         {
@@ -52451,6 +52475,12 @@
         },
         {
           "team": "Washington",
+          "player": "Rahshawn Clark Washington",
+          "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Washington",
           "player": "AJ Ia Arizona State",
           "position": "TE",
           "status": "Out — Transfer Portal Reported"
@@ -52469,6 +52499,12 @@
         },
         {
           "team": "Washington",
+          "player": "Rashid Williams Washington",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Washington",
           "player": "Reed Harris Arizona State",
           "position": "WR",
           "status": "Out — Nfl Draft Opt-Out Reported"
@@ -52479,7 +52515,7 @@
       "url": "https://kickoffstatus.com/games/2026-12-22-delaware-at-miami-oh/",
       "game_date": "2026-12-22",
       "title": "Delaware vs Miami (OH) Injury Report — Sanders Grossman Law Puerto Rico Bowl",
-      "reported": null,
+      "reported": "Tue Dec 22, 9:30 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -52487,6 +52523,78 @@
           "player": "Kaleb Martin Miami (OH)",
           "position": "CB",
           "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Adrian Walker Jr.",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Amariyun Knighten",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Eli Coppess",
+          "position": "DB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Jackson Pons",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Kaleb Martin",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Max Deckard",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Mychal Yharbrough",
+          "position": "DB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Anthony Ludington",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Bai Jobe",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Logan Howell",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "OJ Alexander",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Roosevelt Andrews III",
+          "position": "DL",
+          "status": "Out"
         },
         {
           "team": "Miami (OH)",
@@ -52508,15 +52616,159 @@
         },
         {
           "team": "Miami (OH)",
+          "player": "Blayne Myrick",
+          "position": "LB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Harrison Brewster",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Malcolm McCain",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
           "player": "Malcolm McCain Miami (OH)",
           "position": "LB",
           "status": "Out — Transfer Portal Reported"
         },
         {
           "team": "Miami (OH)",
+          "player": "Brian Beidatsch",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Greg Smith Jr.",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Jonathan Stangl",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Kris Manu",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Shaun Shahu",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "David McComb",
+          "position": "QB",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
           "player": "David McComb Miami (OH)",
           "position": "QB",
           "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Thomas Gotkowski",
+          "position": "QB",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Cade Yacamelli",
+          "position": "RB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Chancellor Sparks",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Jackson Pons Miami (OH)",
+          "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Brayden Boeing",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Eric Karner",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Trey Zvonar",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Brady Simmons",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Braylon Isom",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Carl Jenkins",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "CJ Castner",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Devin Hyatt",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Keith Reynolds",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Michael Parrish",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Miami (OH)",
+          "player": "Will Pressley",
+          "position": "WR",
+          "status": "Out"
         }
       ]
     },
@@ -52527,6 +52779,12 @@
       "reported": null,
       "coverage": "report",
       "players": [
+        {
+          "team": "Georgia Southern",
+          "player": "Isaac Zay Toledo",
+          "position": "LB",
+          "status": "Out — Transfer Portal Reported"
+        },
         {
           "team": "Georgia Southern",
           "player": "John Alan Richter Toledo",
