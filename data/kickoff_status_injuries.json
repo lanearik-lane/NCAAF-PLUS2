@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-22T23:43:18+00:00",
+  "imported_at": "2026-12-23T05:15:50+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -53533,6 +53533,216 @@
           "player": "Andrew Rappleyea Penn State",
           "position": "TE",
           "status": "Out — Nfl Draft Opt-Out Confirmed"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-31-baylor-at-missouri/",
+      "game_date": "2026-12-31",
+      "title": "Baylor vs Missouri Injury Report — Kinder's Texas Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Missouri",
+          "player": "Chris Graves Jr. Missouri",
+          "position": "CB",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "Missouri",
+          "player": "Darris Smith Missouri",
+          "position": "EDGE",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "Missouri",
+          "player": "Garrick Ponder Baylor",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Missouri",
+          "player": "Cayden Green Missouri",
+          "position": "OT",
+          "status": "Out — Nfl Draft Opt-Out Reported"
+        },
+        {
+          "team": "Missouri",
+          "player": "Austin Simmons Missouri",
+          "position": "QB",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "Missouri",
+          "player": "DJ Lagway Baylor",
+          "position": "QB",
+          "status": "Out — Transfer Portal Confirmed"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-31-florida-at-nebraska/",
+      "game_date": "2026-12-31",
+      "title": "Florida vs Nebraska Injury Report — ReliaQuest Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Nebraska",
+          "player": "CJ Bronaugh Florida",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Nebraska",
+          "player": "Dijon Johnson Florida",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Nebraska",
+          "player": "Kendall Guervil Florida",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Nebraska",
+          "player": "Caden Jones Florida",
+          "position": "OT",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Nebraska",
+          "player": "Keelan Smith Nebraska",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-31-smu-at-ucla/",
+      "game_date": "2026-12-31",
+      "title": "SMU vs UCLA Injury Report — Old El Paso Sun Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "UCLA",
+          "player": "Jarvis Lee SMU",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "UCLA",
+          "player": "Zadian Gentry SMU",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "UCLA",
+          "player": "Jahkai Lang SMU",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "UCLA",
+          "player": "Josh Bates SMU",
+          "position": "OC",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "UCLA",
+          "player": "Kendrick Raphael SMU",
+          "position": "RB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "UCLA",
+          "player": "Theo Melin Öhrström SMU",
+          "position": "TE",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "UCLA",
+          "player": "Daylon Singleton SMU",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "UCLA",
+          "player": "Yannick Smith SMU",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-31-usc-at-ole-miss/",
+      "game_date": "2026-12-31",
+      "title": "USC vs Ole Miss Injury Report — Las Vegas Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Ole Miss",
+          "player": "Isaiah Rubin USC",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Marcelles Williams USC",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Braylan Shelby USC",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Jamaal Jarrett USC",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Kameryn Crawford USC",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Floyd Boucard USC",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Jide Abasiri USC",
+          "position": "IDL",
+          "status": "Out — Nfl Draft Opt-Out Reported"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Elijah Paige USC",
+          "position": "OT",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Makhi Frazier Ole Miss",
+          "position": "RB",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Traylon Ray Ole Miss",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
         }
       ]
     }
