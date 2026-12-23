@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-23T05:15:50+00:00",
+  "imported_at": "2026-12-23T13:18:56+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -52409,18 +52409,6 @@
       "players": [
         {
           "team": "Washington",
-          "player": "Albert Smith III Arizona State",
-          "position": "EDGE",
-          "status": "Out — Transfer Portal Reported"
-        },
-        {
-          "team": "Washington",
-          "player": "Devin Hyde Washington",
-          "position": "EDGE",
-          "status": "Out — Transfer Portal Reported"
-        },
-        {
-          "team": "Washington",
           "player": "Salesi Manu Arizona State",
           "position": "EDGE",
           "status": "Out — Transfer Portal Reported"
@@ -52433,20 +52421,8 @@
         },
         {
           "team": "Washington",
-          "player": "Jacob Manu Washington",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "team": "Washington",
           "player": "Lee Fuimaono Arizona State",
           "position": "LB",
-          "status": "Out — Transfer Portal Reported"
-        },
-        {
-          "team": "Washington",
-          "player": "Jalen Klemm Arizona State",
-          "position": "OT",
           "status": "Out — Transfer Portal Reported"
         },
         {
@@ -52475,12 +52451,6 @@
         },
         {
           "team": "Washington",
-          "player": "Rahshawn Clark Washington",
-          "position": "SAF",
-          "status": "Out — Transfer Portal Reported"
-        },
-        {
-          "team": "Washington",
           "player": "AJ Ia Arizona State",
           "position": "TE",
           "status": "Out — Transfer Portal Reported"
@@ -52496,18 +52466,6 @@
           "player": "Plas Johnson Arizona State",
           "position": "WR",
           "status": "Out — Transfer Portal Reported"
-        },
-        {
-          "team": "Washington",
-          "player": "Rashid Williams Washington",
-          "position": "WR",
-          "status": "Out — Transfer Portal Reported"
-        },
-        {
-          "team": "Washington",
-          "player": "Reed Harris Arizona State",
-          "position": "WR",
-          "status": "Out — Nfl Draft Opt-Out Reported"
         }
       ]
     },
@@ -52700,12 +52658,6 @@
         },
         {
           "team": "Miami (OH)",
-          "player": "Jackson Pons Miami (OH)",
-          "position": "SAF",
-          "status": "Out — Transfer Portal Reported"
-        },
-        {
-          "team": "Miami (OH)",
           "player": "Brayden Boeing",
           "position": "TE",
           "status": "Out"
@@ -52779,12 +52731,6 @@
       "reported": "Tue Dec 22, 1:00 PM PT",
       "coverage": "report",
       "players": [
-        {
-          "team": "Georgia Southern",
-          "player": "Isaac Zay Toledo",
-          "position": "LB",
-          "status": "Out — Transfer Portal Reported"
-        },
         {
           "team": "Georgia Southern",
           "player": "John Alan Richter Toledo",
@@ -53545,18 +53491,6 @@
       "players": [
         {
           "team": "Missouri",
-          "player": "Chris Graves Jr. Missouri",
-          "position": "CB",
-          "status": "Out — Nfl Draft Opt-Out Confirmed"
-        },
-        {
-          "team": "Missouri",
-          "player": "Darris Smith Missouri",
-          "position": "EDGE",
-          "status": "Out — Nfl Draft Opt-Out Confirmed"
-        },
-        {
-          "team": "Missouri",
           "player": "Garrick Ponder Baylor",
           "position": "EDGE",
           "status": "Out — Transfer Portal Reported"
@@ -53659,19 +53593,7 @@
         },
         {
           "team": "UCLA",
-          "player": "Theo Melin Öhrström SMU",
-          "position": "TE",
-          "status": "Out — Nfl Draft Opt-Out Confirmed"
-        },
-        {
-          "team": "UCLA",
           "player": "Daylon Singleton SMU",
-          "position": "WR",
-          "status": "Out — Transfer Portal Reported"
-        },
-        {
-          "team": "UCLA",
-          "player": "Yannick Smith SMU",
           "position": "WR",
           "status": "Out — Transfer Portal Reported"
         }
@@ -53728,21 +53650,9 @@
         },
         {
           "team": "Ole Miss",
-          "player": "Elijah Paige USC",
-          "position": "OT",
-          "status": "Out — Nfl Draft Opt-Out Confirmed"
-        },
-        {
-          "team": "Ole Miss",
           "player": "Makhi Frazier Ole Miss",
           "position": "RB",
           "status": "Out — Transfer Portal Confirmed"
-        },
-        {
-          "team": "Ole Miss",
-          "player": "Traylon Ray Ole Miss",
-          "position": "WR",
-          "status": "Out — Transfer Portal Reported"
         }
       ]
     }
