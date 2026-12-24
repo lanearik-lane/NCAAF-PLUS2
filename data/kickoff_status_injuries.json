@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-24T00:00:18+00:00",
+  "imported_at": "2026-12-24T19:50:56+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -53007,14 +53007,32 @@
         },
         {
           "team": "Tulane",
+          "player": "Warren Roberts Jr. Tulane",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Tulane",
           "player": "Gary Rutherford Wyoming",
           "position": "LB",
           "status": "Out — Transfer Portal Reported"
         },
         {
           "team": "Tulane",
+          "player": "Braylon Jenkins Wyoming",
+          "position": "OT",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Tulane",
           "player": "Kadin Semonza Tulane",
           "position": "QB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Tulane",
+          "player": "Nico Hamilton Wyoming",
+          "position": "RB",
           "status": "Out — Transfer Portal Reported"
         },
         {
@@ -53027,6 +53045,18 @@
           "team": "Tulane",
           "player": "Jaden DaCosta Wyoming",
           "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Tulane",
+          "player": "Anthony Brown-Stephens Tulane",
+          "position": "WR",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Tulane",
+          "player": "Jackson Holman Wyoming",
+          "position": "WR",
           "status": "Out — Transfer Portal Reported"
         },
         {
@@ -53097,14 +53127,32 @@
       "players": [
         {
           "team": "Pitt",
+          "player": "Isaiah Neal Pitt",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Pitt",
           "player": "Jaeden Moore Pitt",
           "position": "EDGE",
           "status": "Out — Transfer Portal Reported"
         },
         {
           "team": "Pitt",
+          "player": "BJ Williams Pitt",
+          "position": "IOL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Pitt",
           "player": "Gannon Weathersby James Madison",
           "position": "LB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Pitt",
+          "player": "Bryce Yates Pitt",
+          "position": "WR",
           "status": "Out — Transfer Portal Reported"
         },
         {
@@ -53120,8 +53168,33 @@
       "game_date": "2026-12-26",
       "title": "Marshall vs Central Michigan Injury Report — 68 Ventures Bowl",
       "reported": null,
-      "coverage": "pending",
-      "players": []
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Central Michigan",
+          "player": "Jacob Booth Central Michigan",
+          "position": "OT",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Jadyn Glasser Central Michigan",
+          "position": "QB",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Vaughn Blue Central Michigan",
+          "position": "RB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Nasir Williams Central Michigan",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-12-26-minnesota-at-ucf/",
@@ -53279,6 +53352,12 @@
           "player": "Jacarrius Peak South Carolina",
           "position": "OL",
           "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "South Carolina",
+          "player": "Emory Williams East Carolina",
+          "position": "QB",
+          "status": "Out — Transfer Portal Confirmed"
         }
       ]
     },
@@ -53601,6 +53680,12 @@
           "team": "UCLA",
           "player": "Jahkai Lang SMU",
           "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "UCLA",
+          "player": "Alex Woods SMU",
+          "position": "IOL",
           "status": "Out — Transfer Portal Reported"
         },
         {
