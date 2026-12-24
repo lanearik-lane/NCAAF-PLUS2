@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-23T19:49:25+00:00",
+  "imported_at": "2026-12-24T00:00:18+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -53727,6 +53727,30 @@
           "status": "Out — Transfer Portal Confirmed"
         }
       ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2027-01-01-byu-at-georgia/",
+      "game_date": "2027-01-01",
+      "title": "BYU vs Georgia Injury Report — CFP Quarterfinal · Peach Bowl",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2027-01-01-iowa-at-notre-dame/",
+      "game_date": "2027-01-01",
+      "title": "Iowa vs Notre Dame Injury Report — CFP Quarterfinal · Cotton Bowl Classic",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2027-01-01-texas-at-wake-forest/",
+      "game_date": "2027-01-01",
+      "title": "Texas vs Wake Forest Injury Report — CFP Quarterfinal · Rose Bowl",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
     }
   ]
 }
