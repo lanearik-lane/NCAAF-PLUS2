@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-25T05:43:04+00:00",
+  "imported_at": "2026-12-25T19:38:08+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -53088,9 +53088,21 @@
         },
         {
           "team": "North Carolina",
+          "player": "Will Holmes Illinois",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "North Carolina",
           "player": "Brandon Hansen Illinois",
           "position": "OT",
-          "status": "Out — Transfer Portal Reported"
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "North Carolina",
+          "player": "Katin Houser Illinois",
+          "position": "QB",
+          "status": "Out"
         },
         {
           "team": "North Carolina",
@@ -53208,6 +53220,12 @@
           "player": "Antione Jackson UCF",
           "position": "CB",
           "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "UCF",
+          "player": "John Nestor Minnesota",
+          "position": "CB",
+          "status": "Out — Nfl Draft Opt-Out Reported"
         },
         {
           "team": "UCF",
