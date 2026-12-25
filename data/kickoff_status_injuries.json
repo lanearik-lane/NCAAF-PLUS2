@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-24T23:58:19+00:00",
+  "imported_at": "2026-12-25T05:43:04+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -53836,6 +53836,186 @@
       "reported": null,
       "coverage": "pending",
       "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2027-01-02-iowa-state-at-lsu/",
+      "game_date": "2027-01-02",
+      "title": "Iowa State vs LSU Injury Report — AutoZone Liberty Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "LSU",
+          "player": "Isaac Terrell Iowa State",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "LSU",
+          "player": "Braden Smith Iowa State",
+          "position": "IOL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "LSU",
+          "player": "Whit Weeks LSU",
+          "position": "LB",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "LSU",
+          "player": "Landen Clark LSU",
+          "position": "QB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "LSU",
+          "player": "Trey'Dez Green LSU",
+          "position": "TE",
+          "status": "Out — Nfl Draft Opt-Out Reported"
+        },
+        {
+          "team": "LSU",
+          "player": "Jayce Brown LSU",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2027-01-02-memphis-at-louisiana-tech/",
+      "game_date": "2027-01-02",
+      "title": "Memphis vs Louisiana Tech Injury Report — SERVPRO First Responder Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Louisiana Tech",
+          "player": "Janard Lockhardt Louisiana Tech",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Louisiana Tech",
+          "player": "Philippe LaForge Memphis",
+          "position": "K",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Louisiana Tech",
+          "player": "Alonzo Jackson Jr. Louisiana Tech",
+          "position": "LB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Louisiana Tech",
+          "player": "Hayden Christman Louisiana Tech",
+          "position": "OT",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Louisiana Tech",
+          "player": "Blake Baker Louisiana Tech",
+          "position": "QB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Louisiana Tech",
+          "player": "Marcus Stokes Memphis",
+          "position": "QB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Louisiana Tech",
+          "player": "Trey Kuku Louisiana Tech",
+          "position": "QB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Louisiana Tech",
+          "player": "Harrison Williams Louisiana Tech",
+          "position": "RB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Louisiana Tech",
+          "player": "Sam Fongang Louisiana Tech",
+          "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Louisiana Tech",
+          "player": "Ty Jones Louisiana Tech",
+          "position": "SAF",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Louisiana Tech",
+          "player": "Eli Finley Louisiana Tech",
+          "position": "TE",
+          "status": "Out — Nfl Draft Opt-Out Reported"
+        },
+        {
+          "team": "Louisiana Tech",
+          "player": "Brady Kluse Memphis",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Louisiana Tech",
+          "player": "Jalen Mickens Louisiana Tech",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2027-01-02-ohio-at-north-dakota-state/",
+      "game_date": "2027-01-02",
+      "title": "Ohio vs North Dakota State Injury Report — Snoop Dogg Arizona Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "North Dakota State",
+          "player": "Marion Moore North Dakota State",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "North Dakota State",
+          "player": "Keenan Wilson North Dakota State",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2027-01-02-oklahoma-at-wisconsin/",
+      "game_date": "2027-01-02",
+      "title": "Oklahoma vs Wisconsin Injury Report — Ethos Citrus Bowl",
+      "reported": null,
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Wisconsin",
+          "player": "Sebastian Cheeks Wisconsin",
+          "position": "EDGE",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "Wisconsin",
+          "player": "Darius Afalava Oklahoma",
+          "position": "IOL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Wisconsin",
+          "player": "Peyton Bowen Oklahoma",
+          "position": "SAF",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
+        }
+      ]
     }
   ]
 }
