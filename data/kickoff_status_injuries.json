@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-27T01:16:39+00:00",
+  "imported_at": "2026-12-27T15:56:25+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -53184,104 +53184,194 @@
       "players": [
         {
           "team": "Central Michigan",
-          "player": "Josiah Booker",
-          "position": "DB",
+          "player": "Angel Flores",
+          "position": "",
           "status": "Out"
         },
         {
           "team": "Central Michigan",
-          "player": "Trey Liebhardt",
-          "position": "DB",
+          "player": "Avin Robinson",
+          "position": "",
           "status": "Out"
         },
         {
           "team": "Central Michigan",
-          "player": "Tysen Campbell",
-          "position": "DB",
+          "player": "Camden Kruisenga",
+          "position": "",
           "status": "Out"
         },
         {
           "team": "Central Michigan",
-          "player": "Hunter Zirkle",
-          "position": "DL",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Joey VanWetzinga",
-          "position": "DL",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Korver Demma",
-          "position": "DL",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Rory Callahan",
-          "position": "DL",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Jeremiah McKenzie",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Joshua Atiemo",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Mayson Hitchens",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Victor Earl",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Xavier White",
-          "position": "LB",
+          "player": "Daniel Gomez",
+          "position": "",
           "status": "Out"
         },
         {
           "team": "Central Michigan",
           "player": "Dasan Smith",
-          "position": "OL",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Dontae Robinson",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Hunter Zirkle",
+          "position": "",
           "status": "Out"
         },
         {
           "team": "Central Michigan",
           "player": "Jacob Booth",
-          "position": "OL",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Jadyn Glasser",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Jayel Harris",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Jeremiah McKenzie",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Joey VanWetzinga",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Joshua Atiemo",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Josiah Booker",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Kendall Jones",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Kobe Hendricks",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Korver Demma",
+          "position": "",
           "status": "Out"
         },
         {
           "team": "Central Michigan",
           "player": "Landon Harper",
-          "position": "OL",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Langston Lewis",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Mayson Hitchens",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Nasir Williams",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Rory Callahan",
+          "position": "",
           "status": "Out"
         },
         {
           "team": "Central Michigan",
           "player": "Talon Smith",
-          "position": "OL",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Tommy McIntosh",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Trey Liebhardt",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Tysen Campbell",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Vaughn Blue",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Victor Earl",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Xavier White",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Zac Chapeau",
+          "position": "",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Zack Wagner",
+          "position": "",
           "status": "Out"
         },
         {
           "team": "Central Michigan",
           "player": "Zander Barth",
-          "position": "OL",
+          "position": "",
           "status": "Out"
         },
         {
@@ -53292,51 +53382,9 @@
         },
         {
           "team": "Central Michigan",
-          "player": "Zac Chapeau",
-          "position": "P",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Angel Flores",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Daniel Gomez",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Jadyn Glasser",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
           "player": "Jadyn Glasser Central Michigan",
           "position": "QB",
           "status": "Out — Transfer Portal Confirmed"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Jayel Harris",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Kobe Hendricks",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Vaughn Blue",
-          "position": "RB",
-          "status": "Out"
         },
         {
           "team": "Central Michigan",
@@ -53346,57 +53394,9 @@
         },
         {
           "team": "Central Michigan",
-          "player": "Zack Wagner",
-          "position": "TE",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Avin Robinson",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Camden Kruisenga",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Dontae Robinson",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Kendall Jones",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Langston Lewis",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Nasir Williams",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "Central Michigan",
           "player": "Nasir Williams Central Michigan",
           "position": "WR",
           "status": "Out — Transfer Portal Reported"
-        },
-        {
-          "team": "Central Michigan",
-          "player": "Tommy McIntosh",
-          "position": "WR",
-          "status": "Out"
         }
       ]
     },
