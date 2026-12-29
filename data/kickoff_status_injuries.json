@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-27T15:56:25+00:00",
+  "imported_at": "2026-12-29T18:37:55+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -53577,9 +53577,21 @@
         },
         {
           "team": "South Carolina",
+          "player": "Anthony Addison South Carolina",
+          "position": "EDGE",
+          "status": "Out — Opt-Out Confirmed"
+        },
+        {
+          "team": "South Carolina",
           "player": "Dylan Stewart South Carolina",
           "position": "EDGE",
           "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "South Carolina",
+          "player": "A.J. Holloway South Carolina",
+          "position": "LB",
+          "status": "Out — Transfer Portal Confirmed"
         },
         {
           "team": "South Carolina",
@@ -53598,6 +53610,12 @@
           "player": "Emory Williams East Carolina",
           "position": "QB",
           "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "South Carolina",
+          "player": "Mazeo Bennett Jr. South Carolina",
+          "position": "WR",
+          "status": "Out — Opt-Out Confirmed"
         }
       ]
     },
@@ -53616,8 +53634,32 @@
         },
         {
           "team": "Oregon",
+          "player": "Khalil Laufau Houston",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Oregon",
+          "player": "Conner Weigman Houston",
+          "position": "QB",
+          "status": "Out"
+        },
+        {
+          "team": "Oregon",
           "player": "A.J. Pugliano Oregon",
           "position": "TE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Oregon",
+          "player": "Iverson Hooks Oregon",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Oregon",
+          "player": "Messiah Hampton Oregon",
+          "position": "WR",
           "status": "Out — Transfer Portal Reported"
         }
       ]
@@ -53634,6 +53676,12 @@
           "player": "Ashton Hampton Clemson",
           "position": "CB",
           "status": "Out — Nfl Draft Opt-Out Confirmed"
+        },
+        {
+          "team": "Clemson",
+          "player": "Marcell Gipson Jr. Clemson",
+          "position": "DB",
+          "status": "Out — Transfer Portal Confirmed"
         },
         {
           "team": "Clemson",
@@ -53670,6 +53718,12 @@
           "player": "Peyton Streko Clemson",
           "position": "RB",
           "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Clemson",
+          "player": "Tre Page III Oklahoma State",
+          "position": "RB",
+          "status": "Out — Transfer Portal Reported"
         },
         {
           "team": "Clemson",
@@ -53822,6 +53876,12 @@
         },
         {
           "team": "Missouri",
+          "player": "Devon Jordan Baylor",
+          "position": "CB",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Missouri",
           "player": "Darris Smith Missouri",
           "position": "EDGE",
           "status": "Out — Nfl Draft Opt-Out Confirmed"
@@ -53848,6 +53908,12 @@
           "team": "Missouri",
           "player": "DJ Lagway Baylor",
           "position": "QB",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Missouri",
+          "player": "Caden Knighten Baylor",
+          "position": "RB",
           "status": "Out — Transfer Portal Confirmed"
         }
       ]
@@ -53885,9 +53951,21 @@
         },
         {
           "team": "Nebraska",
+          "player": "Vincent Shavers Jr. Nebraska",
+          "position": "LB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Nebraska",
           "player": "Caden Jones Florida",
           "position": "OT",
           "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Nebraska",
+          "player": "Jadan Baugh Florida",
+          "position": "RB",
+          "status": "Out — Opt-Out Confirmed"
         },
         {
           "team": "Nebraska",
@@ -53936,8 +54014,20 @@
         },
         {
           "team": "UCLA",
+          "player": "PJ Williams SMU",
+          "position": "OT",
+          "status": "Out — Nfl Draft Opt-Out Reported"
+        },
+        {
+          "team": "UCLA",
           "player": "Kendrick Raphael SMU",
           "position": "RB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "UCLA",
+          "player": "Randy Pittman Jr. SMU",
+          "position": "TE",
           "status": "Out — Transfer Portal Reported"
         },
         {
@@ -54008,6 +54098,12 @@
           "player": "Kameryn Crawford USC",
           "position": "EDGE",
           "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Luke Wafle USC",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
         },
         {
           "team": "Ole Miss",
@@ -54089,6 +54185,12 @@
           "player": "Isaac Terrell Iowa State",
           "position": "EDGE",
           "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "LSU",
+          "player": "Princewill Umanmielen LSU",
+          "position": "EDGE",
+          "status": "Out — Nfl Draft Opt-Out Reported"
         },
         {
           "team": "LSU",
