@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-29T18:37:55+00:00",
+  "imported_at": "2026-12-30T21:53:28+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -53855,6 +53855,12 @@
         },
         {
           "team": "Kentucky",
+          "player": "Kenny Minchey Kentucky",
+          "position": "QB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Kentucky",
           "player": "Andrew Rappleyea Penn State",
           "position": "TE",
           "status": "Out — Nfl Draft Opt-Out Confirmed"
@@ -53912,6 +53918,12 @@
         },
         {
           "team": "Missouri",
+          "player": "Edward Griffin Baylor",
+          "position": "QB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Missouri",
           "player": "Caden Knighten Baylor",
           "position": "RB",
           "status": "Out — Transfer Portal Confirmed"
@@ -53966,6 +53978,12 @@
           "player": "Jadan Baugh Florida",
           "position": "RB",
           "status": "Out — Opt-Out Confirmed"
+        },
+        {
+          "team": "Nebraska",
+          "player": "Jacory Barney Jr. Nebraska",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
         },
         {
           "team": "Nebraska",
@@ -54053,7 +54071,7 @@
     {
       "url": "https://kickoffstatus.com/games/2026-12-31-usc-at-ole-miss/",
       "game_date": "2026-12-31",
-      "title": "USC vs Ole Miss Injury Report — Las Vegas Bowl",
+      "title": "USC vs Ole Miss Injury Report — Las Vegas Bowl Presented by AWM",
       "reported": null,
       "coverage": "report",
       "players": [
@@ -54103,7 +54121,7 @@
           "team": "Ole Miss",
           "player": "Luke Wafle USC",
           "position": "EDGE",
-          "status": "Out — Transfer Portal Reported"
+          "status": "Out — Opt-Out Reported"
         },
         {
           "team": "Ole Miss",
@@ -54122,6 +54140,12 @@
           "player": "Ryon Sayeri USC",
           "position": "K",
           "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Desman Stephens II USC",
+          "position": "LB",
+          "status": "Out — Transfer Portal Reported"
         },
         {
           "team": "Ole Miss",
