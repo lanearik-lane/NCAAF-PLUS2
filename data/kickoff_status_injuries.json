@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-30T21:53:28+00:00",
+  "imported_at": "2026-12-31T18:29:50+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -53951,7 +53951,19 @@
         },
         {
           "team": "Nebraska",
+          "player": "L.J. McCray Florida",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Nebraska",
           "player": "Kendall Guervil Florida",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Nebraska",
+          "player": "Riley Van Poppel Nebraska",
           "position": "IDL",
           "status": "Out — Transfer Portal Reported"
         },
@@ -54008,6 +54020,12 @@
         },
         {
           "team": "UCLA",
+          "player": "Robert Stafford III UCLA",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "UCLA",
           "player": "Zadian Gentry SMU",
           "position": "CB",
           "status": "Out — Transfer Portal Reported"
@@ -54028,6 +54046,12 @@
           "team": "UCLA",
           "player": "Josh Bates SMU",
           "position": "OC",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "UCLA",
+          "player": "K.D. Arnold UCLA",
+          "position": "OT",
           "status": "Out — Transfer Portal Reported"
         },
         {
@@ -54149,6 +54173,36 @@
         },
         {
           "team": "Ole Miss",
+          "player": "Jadyn Walker USC",
+          "position": "LB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "JaMichael Garrett Ole Miss",
+          "position": "LB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Enoch Wangoy Ole Miss",
+          "position": "OL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Jalan Chapman Ole Miss",
+          "position": "OL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Ole Miss",
+          "player": "Connor Howes Ole Miss",
+          "position": "OT",
+          "status": "Out — Transfer Portal Confirmed"
+        },
+        {
+          "team": "Ole Miss",
           "player": "Elijah Paige USC",
           "position": "OT",
           "status": "Out — Nfl Draft Opt-Out Confirmed"
@@ -54178,24 +54232,63 @@
       "game_date": "2027-01-01",
       "title": "BYU vs Georgia Injury Report — CFP Quarterfinal · Peach Bowl",
       "reported": null,
-      "coverage": "pending",
-      "players": []
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Georgia",
+          "player": "Maurice Hayes Georgia",
+          "position": "CB",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2027-01-01-iowa-at-notre-dame/",
       "game_date": "2027-01-01",
       "title": "Iowa vs Notre Dame Injury Report — CFP Quarterfinal · Cotton Bowl Classic",
       "reported": null,
-      "coverage": "pending",
-      "players": []
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Iowa",
+          "player": "Emmanuel Olagbaju Iowa",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Iowa",
+          "player": "Blake Hebert Notre Dame",
+          "position": "QB",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2027-01-01-texas-at-wake-forest/",
       "game_date": "2027-01-01",
       "title": "Texas vs Wake Forest Injury Report — CFP Quarterfinal · Rose Bowl Game Pres. by Prudential",
       "reported": null,
-      "coverage": "pending",
-      "players": []
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Wake Forest",
+          "player": "Smith Orogbo Texas",
+          "position": "EDGE",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Wake Forest",
+          "player": "Josiah Sharma Texas",
+          "position": "IDL",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Wake Forest",
+          "player": "Jett Walker Texas",
+          "position": "RB",
+          "status": "Out — Transfer Portal Reported"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2027-01-02-iowa-state-at-lsu/",
@@ -54224,6 +54317,12 @@
         },
         {
           "team": "LSU",
+          "player": "TJ Dottery LSU",
+          "position": "LB",
+          "status": "Out — Nfl Draft Opt-Out Reported"
+        },
+        {
+          "team": "LSU",
           "player": "Whit Weeks LSU",
           "position": "LB",
           "status": "Out — Nfl Draft Opt-Out Confirmed"
@@ -54236,9 +54335,27 @@
         },
         {
           "team": "LSU",
+          "player": "Harlem Berry LSU",
+          "position": "RB",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "LSU",
+          "player": "Ty Benefield LSU",
+          "position": "SAF",
+          "status": "Out — Nfl Draft Opt-Out Reported"
+        },
+        {
+          "team": "LSU",
           "player": "Trey'Dez Green LSU",
           "position": "TE",
           "status": "Out — Nfl Draft Opt-Out Reported"
+        },
+        {
+          "team": "LSU",
+          "player": "Jackson Harris LSU",
+          "position": "WR",
+          "status": "Out — Nfl Draft Opt-Out Confirmed"
         },
         {
           "team": "LSU",
@@ -54330,6 +54447,12 @@
         {
           "team": "Louisiana Tech",
           "player": "Jalen Mickens Louisiana Tech",
+          "position": "WR",
+          "status": "Out — Transfer Portal Reported"
+        },
+        {
+          "team": "Louisiana Tech",
+          "player": "Marcus Calwise Jr. Louisiana Tech",
           "position": "WR",
           "status": "Out — Transfer Portal Reported"
         }
